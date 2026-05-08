@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="PgTablesDs" targetNamespace="http://tempuri.org/PgTablesDs.xsd" xmlns:mstns="http://tempuri.org/PgTablesDs.xsd" xmlns="http://tempuri.org/PgTablesDs.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="PgTablesDs" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="PgTablesDs" msprop:Generator_UserDSName="PgTablesDs">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="PgTable" msprop:Generator_TableClassName="PgTableDataTable" msprop:Generator_TableVarName="tablePgTable" msprop:Generator_TablePropName="PgTable" msprop:Generator_RowDeletingName="PgTableRowDeleting" msprop:Generator_UserTableName="PgTable" msprop:Generator_RowChangingName="PgTableRowChanging" msprop:Generator_RowEvHandlerName="PgTableRowChangeEventHandler" msprop:Generator_RowDeletedName="PgTableRowDeleted" msprop:Generator_RowEvArgName="PgTableRowChangeEvent" msprop:Generator_RowChangedName="PgTableRowChanged" msprop:Generator_RowClassName="PgTableRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="rowNo" msprop:Generator_ColumnVarNameInTable="columnrowNo" msprop:Generator_ColumnPropNameInRow="rowNo" msprop:Generator_ColumnPropNameInTable="rowNoColumn" msprop:Generator_UserColumnName="rowNo" type="xs:int" minOccurs="0" />
+              <xs:element name="tableID" msprop:Generator_ColumnVarNameInTable="columntableID" msprop:Generator_ColumnPropNameInRow="tableID" msprop:Generator_ColumnPropNameInTable="tableIDColumn" msprop:Generator_UserColumnName="tableID" type="xs:int" />
+              <xs:element name="tableName" msprop:Generator_ColumnVarNameInTable="columntableName" msprop:Generator_ColumnPropNameInRow="tableName" msprop:Generator_ColumnPropNameInTable="tableNameColumn" msprop:Generator_UserColumnName="tableName" type="xs:string" minOccurs="0" />
+              <xs:element name="owner" msprop:Generator_ColumnVarNameInTable="columnowner" msprop:Generator_ColumnPropNameInRow="owner" msprop:Generator_ColumnPropNameInTable="ownerColumn" msprop:Generator_UserColumnName="owner" type="xs:string" minOccurs="0" />
+              <xs:element name="objType" msprop:Generator_ColumnVarNameInTable="columnobjType" msprop:Generator_ColumnPropNameInRow="objType" msprop:Generator_ColumnPropNameInTable="objTypeColumn" msprop:Generator_UserColumnName="objType" type="xs:string" minOccurs="0" />
+              <xs:element name="createTime" msprop:Generator_ColumnVarNameInTable="columncreateTime" msprop:Generator_ColumnPropNameInRow="createTime" msprop:Generator_ColumnPropNameInTable="createTimeColumn" msprop:Generator_UserColumnName="createTime" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="modifyTime" msprop:Generator_ColumnVarNameInTable="columnmodifyTime" msprop:Generator_ColumnPropNameInRow="modifyTime" msprop:Generator_ColumnPropNameInTable="modifyTimeColumn" msprop:Generator_UserColumnName="modifyTime" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="descName" msprop:Generator_ColumnVarNameInTable="columndescName" msprop:Generator_ColumnPropNameInRow="descName" msprop:Generator_ColumnPropNameInTable="descNameColumn" msprop:Generator_UserColumnName="descName" type="xs:string" minOccurs="0" />
+              <xs:element name="description" msprop:Generator_ColumnVarNameInTable="columndescription" msprop:Generator_ColumnPropNameInRow="description" msprop:Generator_ColumnPropNameInTable="descriptionColumn" msprop:Generator_UserColumnName="description" type="xs:string" minOccurs="0" />
+              <xs:element name="comment" msprop:Generator_ColumnVarNameInTable="columncomment" msprop:Generator_ColumnPropNameInRow="comment" msprop:Generator_ColumnPropNameInTable="commentColumn" msprop:Generator_UserColumnName="comment" type="xs:string" minOccurs="0" />
+              <xs:element name="useYn" msprop:Generator_ColumnVarNameInTable="columnuseYn" msprop:Generator_ColumnPropNameInRow="useYn" msprop:Generator_ColumnPropNameInTable="useYnColumn" msprop:Generator_UserColumnName="useYn" type="xs:string" minOccurs="0" />
+              <xs:element name="colCnt" msprop:Generator_ColumnVarNameInTable="columncolCnt" msprop:Generator_ColumnPropNameInRow="colCnt" msprop:Generator_ColumnPropNameInTable="colCntColumn" msprop:Generator_UserColumnName="colCnt" type="xs:int" minOccurs="0" />
+              <xs:element name="tableSize" msprop:Generator_ColumnVarNameInTable="columntableSize" msprop:Generator_ColumnPropNameInRow="tableSize" msprop:Generator_ColumnPropNameInTable="tableSizeColumn" msprop:Generator_UserColumnName="tableSize" type="xs:int" minOccurs="0" />
+              <xs:element name="tableRows" msprop:Generator_ColumnVarNameInTable="columntableRows" msprop:Generator_ColumnPropNameInRow="tableRows" msprop:Generator_ColumnPropNameInTable="tableRowsColumn" msprop:Generator_UserColumnName="tableRows" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PgTableCols" msprop:Generator_TableClassName="PgTableColsDataTable" msprop:Generator_TableVarName="tablePgTableCols" msprop:Generator_TablePropName="PgTableCols" msprop:Generator_RowDeletingName="PgTableColsRowDeleting" msprop:Generator_UserTableName="PgTableCols" msprop:Generator_RowChangingName="PgTableColsRowChanging" msprop:Generator_RowEvHandlerName="PgTableColsRowChangeEventHandler" msprop:Generator_RowDeletedName="PgTableColsRowDeleted" msprop:Generator_RowEvArgName="PgTableColsRowChangeEvent" msprop:Generator_RowChangedName="PgTableColsRowChanged" msprop:Generator_RowClassName="PgTableColsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tableID" msprop:Generator_ColumnVarNameInTable="columntableID" msprop:Generator_ColumnPropNameInRow="tableID" msprop:Generator_ColumnPropNameInTable="tableIDColumn" msprop:Generator_UserColumnName="tableID" type="xs:int" />
+              <xs:element name="rowNo" msprop:Generator_ColumnVarNameInTable="columnrowNo" msprop:Generator_ColumnPropNameInRow="rowNo" msprop:Generator_ColumnPropNameInTable="rowNoColumn" msprop:Generator_UserColumnName="rowNo" type="xs:int" />
+              <xs:element name="columnID" msprop:Generator_ColumnVarNameInTable="columncolumnID" msprop:Generator_ColumnPropNameInRow="columnID" msprop:Generator_ColumnPropNameInTable="columnIDColumn" msprop:Generator_UserColumnName="columnID" type="xs:int" />
+              <xs:element name="columnNm" msprop:Generator_ColumnVarNameInTable="columncolumnNm" msprop:Generator_ColumnPropNameInRow="columnNm" msprop:Generator_ColumnPropNameInTable="columnNmColumn" msprop:Generator_UserColumnName="columnNm" type="xs:string" minOccurs="0" />
+              <xs:element name="colType" msprop:Generator_ColumnVarNameInTable="columncolType" msprop:Generator_ColumnPropNameInRow="colType" msprop:Generator_ColumnPropNameInTable="colTypeColumn" msprop:Generator_UserColumnName="colType" type="xs:string" minOccurs="0" />
+              <xs:element name="colLen" msprop:Generator_ColumnVarNameInTable="columncolLen" msprop:Generator_ColumnPropNameInRow="colLen" msprop:Generator_ColumnPropNameInTable="colLenColumn" msprop:Generator_UserColumnName="colLen" type="xs:string" minOccurs="0" />
+              <xs:element name="nullable" msprop:Generator_ColumnVarNameInTable="columnnullable" msprop:Generator_ColumnPropNameInRow="nullable" msprop:Generator_ColumnPropNameInTable="nullableColumn" msprop:Generator_UserColumnName="nullable" type="xs:string" minOccurs="0" />
+              <xs:element name="description" msprop:Generator_ColumnVarNameInTable="columndescription" msprop:Generator_ColumnPropNameInRow="description" msprop:Generator_ColumnPropNameInTable="descriptionColumn" msprop:Generator_UserColumnName="description" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PgTableIdxs" msprop:Generator_TableClassName="PgTableIdxsDataTable" msprop:Generator_TableVarName="tablePgTableIdxs" msprop:Generator_TablePropName="PgTableIdxs" msprop:Generator_RowDeletingName="PgTableIdxsRowDeleting" msprop:Generator_UserTableName="PgTableIdxs" msprop:Generator_RowChangingName="PgTableIdxsRowChanging" msprop:Generator_RowEvHandlerName="PgTableIdxsRowChangeEventHandler" msprop:Generator_RowDeletedName="PgTableIdxsRowDeleted" msprop:Generator_RowEvArgName="PgTableIdxsRowChangeEvent" msprop:Generator_RowChangedName="PgTableIdxsRowChanged" msprop:Generator_RowClassName="PgTableIdxsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tableID" msprop:Generator_ColumnVarNameInTable="columntableID" msprop:Generator_ColumnPropNameInRow="tableID" msprop:Generator_ColumnPropNameInTable="tableIDColumn" msprop:Generator_UserColumnName="tableID" type="xs:int" />
+              <xs:element name="rowNo" msprop:Generator_ColumnVarNameInTable="columnrowNo" msprop:Generator_ColumnPropNameInRow="rowNo" msprop:Generator_ColumnPropNameInTable="rowNoColumn" msprop:Generator_UserColumnName="rowNo" type="xs:int" />
+              <xs:element name="indexName" msprop:Generator_ColumnVarNameInTable="columnindexName" msprop:Generator_ColumnPropNameInRow="indexName" msprop:Generator_ColumnPropNameInTable="indexNameColumn" msprop:Generator_UserColumnName="indexName" type="xs:string" minOccurs="0" />
+              <xs:element name="isClustered" msprop:Generator_ColumnVarNameInTable="columnisClustered" msprop:Generator_ColumnPropNameInRow="isClustered" msprop:Generator_ColumnPropNameInTable="isClusteredColumn" msprop:Generator_UserColumnName="isClustered" type="xs:string" minOccurs="0" />
+              <xs:element name="colName" msprop:Generator_ColumnVarNameInTable="columncolName" msprop:Generator_ColumnPropNameInRow="colName" msprop:Generator_ColumnPropNameInTable="colNameColumn" msprop:Generator_UserColumnName="colName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PgTableRefs" msprop:Generator_TableClassName="PgTableRefsDataTable" msprop:Generator_TableVarName="tablePgTableRefs" msprop:Generator_TablePropName="PgTableRefs" msprop:Generator_RowDeletingName="PgTableRefsRowDeleting" msprop:Generator_UserTableName="PgTableRefs" msprop:Generator_RowChangingName="PgTableRefsRowChanging" msprop:Generator_RowEvHandlerName="PgTableRefsRowChangeEventHandler" msprop:Generator_RowDeletedName="PgTableRefsRowDeleted" msprop:Generator_RowEvArgName="PgTableRefsRowChangeEvent" msprop:Generator_RowChangedName="PgTableRefsRowChanged" msprop:Generator_RowClassName="PgTableRefsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tableID" msprop:Generator_ColumnVarNameInTable="columntableID" msprop:Generator_ColumnPropNameInRow="tableID" msprop:Generator_ColumnPropNameInTable="tableIDColumn" msprop:Generator_UserColumnName="tableID" type="xs:int" />
+              <xs:element name="rowNo" msprop:Generator_ColumnVarNameInTable="columnrowNo" msprop:Generator_ColumnPropNameInRow="rowNo" msprop:Generator_ColumnPropNameInTable="rowNoColumn" msprop:Generator_UserColumnName="rowNo" type="xs:int" />
+              <xs:element name="keyNm" msprop:Generator_ColumnVarNameInTable="columnkeyNm" msprop:Generator_ColumnPropNameInRow="keyNm" msprop:Generator_ColumnPropNameInTable="keyNmColumn" msprop:Generator_UserColumnName="keyNm" type="xs:string" minOccurs="0" />
+              <xs:element name="colName" msprop:Generator_ColumnVarNameInTable="columncolName" msprop:Generator_ColumnPropNameInRow="colName" msprop:Generator_ColumnPropNameInTable="colNameColumn" msprop:Generator_UserColumnName="colName" type="xs:string" minOccurs="0" />
+              <xs:element name="refObjName" msprop:Generator_ColumnVarNameInTable="columnrefObjName" msprop:Generator_ColumnPropNameInRow="refObjName" msprop:Generator_ColumnPropNameInTable="refObjNameColumn" msprop:Generator_UserColumnName="refObjName" type="xs:string" minOccurs="0" />
+              <xs:element name="refColName" msprop:Generator_ColumnVarNameInTable="columnrefColName" msprop:Generator_ColumnPropNameInRow="refColName" msprop:Generator_ColumnPropNameInTable="refColNameColumn" msprop:Generator_UserColumnName="refColName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PgTableDefs" msprop:Generator_TableClassName="PgTableDefsDataTable" msprop:Generator_TableVarName="tablePgTableDefs" msprop:Generator_TablePropName="PgTableDefs" msprop:Generator_RowDeletingName="PgTableDefsRowDeleting" msprop:Generator_UserTableName="PgTableDefs" msprop:Generator_RowChangingName="PgTableDefsRowChanging" msprop:Generator_RowEvHandlerName="PgTableDefsRowChangeEventHandler" msprop:Generator_RowDeletedName="PgTableDefsRowDeleted" msprop:Generator_RowEvArgName="PgTableDefsRowChangeEvent" msprop:Generator_RowChangedName="PgTableDefsRowChanged" msprop:Generator_RowClassName="PgTableDefsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tableID" msprop:Generator_ColumnVarNameInTable="columntableID" msprop:Generator_ColumnPropNameInRow="tableID" msprop:Generator_ColumnPropNameInTable="tableIDColumn" msprop:Generator_UserColumnName="tableID" type="xs:int" />
+              <xs:element name="rowNo" msprop:Generator_ColumnVarNameInTable="columnrowNo" msprop:Generator_ColumnPropNameInRow="rowNo" msprop:Generator_ColumnPropNameInTable="rowNoColumn" msprop:Generator_UserColumnName="rowNo" type="xs:int" />
+              <xs:element name="objName" msprop:Generator_ColumnVarNameInTable="columnobjName" msprop:Generator_ColumnPropNameInRow="objName" msprop:Generator_ColumnPropNameInTable="objNameColumn" msprop:Generator_UserColumnName="objName" type="xs:string" minOccurs="0" />
+              <xs:element name="colName" msprop:Generator_ColumnVarNameInTable="columncolName" msprop:Generator_ColumnPropNameInRow="colName" msprop:Generator_ColumnPropNameInTable="colNameColumn" msprop:Generator_UserColumnName="colName" type="xs:string" minOccurs="0" />
+              <xs:element name="definition" msprop:Generator_ColumnVarNameInTable="columndefinition" msprop:Generator_ColumnPropNameInRow="definition" msprop:Generator_ColumnPropNameInTable="definitionColumn" msprop:Generator_UserColumnName="definition" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PgTableChks" msprop:Generator_TableClassName="PgTableChksDataTable" msprop:Generator_TableVarName="tablePgTableChks" msprop:Generator_TablePropName="PgTableChks" msprop:Generator_RowDeletingName="PgTableChksRowDeleting" msprop:Generator_UserTableName="PgTableChks" msprop:Generator_RowChangingName="PgTableChksRowChanging" msprop:Generator_RowEvHandlerName="PgTableChksRowChangeEventHandler" msprop:Generator_RowDeletedName="PgTableChksRowDeleted" msprop:Generator_RowEvArgName="PgTableChksRowChangeEvent" msprop:Generator_RowChangedName="PgTableChksRowChanged" msprop:Generator_RowClassName="PgTableChksRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tableID" msprop:Generator_ColumnVarNameInTable="columntableID" msprop:Generator_ColumnPropNameInRow="tableID" msprop:Generator_ColumnPropNameInTable="tableIDColumn" msprop:Generator_UserColumnName="tableID" type="xs:int" />
+              <xs:element name="rowNo" msprop:Generator_ColumnVarNameInTable="columnrowNo" msprop:Generator_ColumnPropNameInRow="rowNo" msprop:Generator_ColumnPropNameInTable="rowNoColumn" msprop:Generator_UserColumnName="rowNo" type="xs:int" />
+              <xs:element name="objName" msprop:Generator_ColumnVarNameInTable="columnobjName" msprop:Generator_ColumnPropNameInRow="objName" msprop:Generator_ColumnPropNameInTable="objNameColumn" msprop:Generator_UserColumnName="objName" type="xs:string" minOccurs="0" />
+              <xs:element name="colName" msprop:Generator_ColumnVarNameInTable="columncolName" msprop:Generator_ColumnPropNameInRow="colName" msprop:Generator_ColumnPropNameInTable="colNameColumn" msprop:Generator_UserColumnName="colName" type="xs:string" minOccurs="0" />
+              <xs:element name="definition" msprop:Generator_ColumnVarNameInTable="columndefinition" msprop:Generator_ColumnPropNameInRow="definition" msprop:Generator_ColumnPropNameInTable="definitionColumn" msprop:Generator_UserColumnName="definition" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="PgTableTrgs" msprop:Generator_TableClassName="PgTableTrgsDataTable" msprop:Generator_TableVarName="tablePgTableTrgs" msprop:Generator_TablePropName="PgTableTrgs" msprop:Generator_RowDeletingName="PgTableTrgsRowDeleting" msprop:Generator_UserTableName="PgTableTrgs" msprop:Generator_RowChangingName="PgTableTrgsRowChanging" msprop:Generator_RowEvHandlerName="PgTableTrgsRowChangeEventHandler" msprop:Generator_RowDeletedName="PgTableTrgsRowDeleted" msprop:Generator_RowEvArgName="PgTableTrgsRowChangeEvent" msprop:Generator_RowChangedName="PgTableTrgsRowChanged" msprop:Generator_RowClassName="PgTableTrgsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tableID" msprop:Generator_ColumnVarNameInTable="columntableID" msprop:Generator_ColumnPropNameInRow="tableID" msprop:Generator_ColumnPropNameInTable="tableIDColumn" msprop:Generator_UserColumnName="tableID" type="xs:int" />
+              <xs:element name="rowNo" msprop:Generator_ColumnVarNameInTable="columnrowNo" msprop:Generator_ColumnPropNameInRow="rowNo" msprop:Generator_ColumnPropNameInTable="rowNoColumn" msprop:Generator_UserColumnName="rowNo" type="xs:int" />
+              <xs:element name="objName" msprop:Generator_ColumnVarNameInTable="columnobjName" msprop:Generator_ColumnPropNameInRow="objName" msprop:Generator_ColumnPropNameInTable="objNameColumn" msprop:Generator_UserColumnName="objName" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PgTable" />
+      <xs:field xpath="mstns:tableID" />
+    </xs:unique>
+    <xs:unique name="PgTableCols_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PgTableCols" />
+      <xs:field xpath="mstns:tableID" />
+      <xs:field xpath="mstns:rowNo" />
+    </xs:unique>
+    <xs:unique name="PgTableIdxs_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PgTableIdxs" />
+      <xs:field xpath="mstns:tableID" />
+      <xs:field xpath="mstns:rowNo" />
+    </xs:unique>
+    <xs:unique name="PgTableRefs_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PgTableRefs" />
+      <xs:field xpath="mstns:rowNo" />
+      <xs:field xpath="mstns:tableID" />
+    </xs:unique>
+    <xs:unique name="PgTableDefs_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PgTableDefs" />
+      <xs:field xpath="mstns:tableID" />
+      <xs:field xpath="mstns:rowNo" />
+    </xs:unique>
+    <xs:unique name="PgTableChks_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PgTableChks" />
+      <xs:field xpath="mstns:tableID" />
+      <xs:field xpath="mstns:rowNo" />
+    </xs:unique>
+    <xs:unique name="PgTableTrgs_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:PgTableTrgs" />
+      <xs:field xpath="mstns:tableID" />
+      <xs:field xpath="mstns:rowNo" />
+    </xs:unique>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo>
+      <msdata:Relationship name="FK_PgTable_PgTableCols" msdata:parent="PgTable" msdata:child="PgTableCols" msdata:parentkey="tableID" msdata:childkey="tableID" msprop:Generator_UserChildTable="PgTableCols" msprop:Generator_ChildPropName="GetPgTableColsRows" msprop:Generator_UserParentTable="PgTable" msprop:Generator_UserRelationName="FK_PgTable_PgTableCols" msprop:Generator_RelationVarName="relationFK_PgTable_PgTableCols" msprop:Generator_ParentPropName="PgTableRow" />
+      <msdata:Relationship name="FK_PgTable_PgTableIdxs" msdata:parent="PgTable" msdata:child="PgTableIdxs" msdata:parentkey="tableID" msdata:childkey="tableID" msprop:Generator_UserChildTable="PgTableIdxs" msprop:Generator_ChildPropName="GetPgTableIdxsRows" msprop:Generator_UserParentTable="PgTable" msprop:Generator_UserRelationName="FK_PgTable_PgTableIdxs" msprop:Generator_RelationVarName="relationFK_PgTable_PgTableIdxs" msprop:Generator_ParentPropName="PgTableRow" />
+      <msdata:Relationship name="FK_PgTable_PgTableRefs" msdata:parent="PgTable" msdata:child="PgTableRefs" msdata:parentkey="tableID" msdata:childkey="tableID" msprop:Generator_UserChildTable="PgTableRefs" msprop:Generator_ChildPropName="GetPgTableRefsRows" msprop:Generator_UserParentTable="PgTable" msprop:Generator_UserRelationName="FK_PgTable_PgTableRefs" msprop:Generator_RelationVarName="relationFK_PgTable_PgTableRefs" msprop:Generator_ParentPropName="PgTableRow" />
+      <msdata:Relationship name="FK_PgTable_PgTableDefs" msdata:parent="PgTable" msdata:child="PgTableDefs" msdata:parentkey="tableID" msdata:childkey="tableID" msprop:Generator_UserChildTable="PgTableDefs" msprop:Generator_ChildPropName="GetPgTableDefsRows" msprop:Generator_UserParentTable="PgTable" msprop:Generator_UserRelationName="FK_PgTable_PgTableDefs" msprop:Generator_RelationVarName="relationFK_PgTable_PgTableDefs" msprop:Generator_ParentPropName="PgTableRow" />
+      <msdata:Relationship name="FK_PgTable_PgTableChks" msdata:parent="PgTable" msdata:child="PgTableChks" msdata:parentkey="tableID" msdata:childkey="tableID" msprop:Generator_UserChildTable="PgTableChks" msprop:Generator_ChildPropName="GetPgTableChksRows" msprop:Generator_UserParentTable="PgTable" msprop:Generator_UserRelationName="FK_PgTable_PgTableChks" msprop:Generator_RelationVarName="relationFK_PgTable_PgTableChks" msprop:Generator_ParentPropName="PgTableRow" />
+      <msdata:Relationship name="FK_PgTable_PgTableTrgs" msdata:parent="PgTable" msdata:child="PgTableTrgs" msdata:parentkey="tableID" msdata:childkey="tableID" msprop:Generator_UserChildTable="PgTableTrgs" msprop:Generator_ChildPropName="GetPgTableTrgsRows" msprop:Generator_UserParentTable="PgTable" msprop:Generator_UserRelationName="FK_PgTable_PgTableTrgs" msprop:Generator_RelationVarName="relationFK_PgTable_PgTableTrgs" msprop:Generator_ParentPropName="PgTableRow" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>

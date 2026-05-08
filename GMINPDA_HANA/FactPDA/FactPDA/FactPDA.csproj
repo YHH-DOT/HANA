@@ -1,0 +1,465 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <PackageId>FactPDA</PackageId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Views\MB900100\**" />
+    <EmbeddedResource Remove="Views\MB900100\**" />
+    <None Remove="Views\MB900100\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\ng.mp3" />
+    <None Remove="Resources\ok.mp3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\ok.mp3" />
+    <EmbeddedResource Include="Resources\ng.mp3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Acr.UserDialogs" Version="7.0.1" />
+    <PackageReference Include="CarouselView.FormsPlugin" Version="5.2.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="11.0.2" />
+    <PackageReference Include="System.Net.Http" Version="4.3.3" />
+    <PackageReference Include="Xam.Plugin.Media" Version="4.0.1.5" />
+    <PackageReference Include="Xam.Plugin.SimpleAudioPlayer" Version="1.1.0" />
+    <PackageReference Include="Xam.Plugins.Settings" Version="3.1.1" />
+    <PackageReference Include="Xamarin.Forms" Version="3.0.0.561731" />
+    <PackageReference Include="Xamarin.Forms.DataGrid" Version="3.1.0" />
+    <PackageReference Include="ZXing.Net.Mobile" Version="2.4.1" />
+    <PackageReference Include="ZXing.Net.Mobile.Forms" Version="2.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controls\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="FactPOP.Models">
+      <HintPath>Dlls\FactPOP.Models.dll</HintPath>
+    </Reference>
+    <Reference Include="FactPOP.Util">
+      <HintPath>Dlls\FactPOP.Util.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Android">
+      <HintPath>..\..\..\..\..\Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE\ReferenceAssemblies\Microsoft\Framework\MonoAndroid\v8.1\Mono.Android.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Views\MB010100\MB010100Page.xaml.cs">
+      <DependentUpon>MB010100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB010100\MB010110Page.xaml.cs">
+      <DependentUpon>MB010110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB010100\MB010120Page.xaml.cs">
+      <DependentUpon>MB010120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB010100\MB010130Page.xaml.cs">
+      <DependentUpon>MB010130Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB010100\MB010140Page.xaml.cs">
+      <DependentUpon>MB010140Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB020100\MB020100Page.xaml.cs">
+      <DependentUpon>MB020100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB020100\MB020110Page.xaml.cs">
+      <DependentUpon>MB020110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB030100\MB030100Page.xaml.cs">
+      <DependentUpon>MB030100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB030100\MB030110Page.xaml.cs">
+      <DependentUpon>MB030110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB040100\MB040100Page.xaml.cs">
+      <DependentUpon>MB040100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB050100\MB050100Page.xaml.cs">
+      <DependentUpon>MB050100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB050100\MB050110Page.xaml.cs">
+      <DependentUpon>MB050110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB050100\MB050120Page.xaml.cs">
+      <DependentUpon>MB050120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB060100\MB060100Page.xaml.cs">
+      <DependentUpon>MB060100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB060100\MB060110Page.xaml.cs">
+      <DependentUpon>MB060110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB080100\MB080120Page.xaml.cs">
+      <DependentUpon>MB080120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB120100\MB110100Page.xaml.cs">
+      <DependentUpon>%(Filename)</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB120100\MB110110Page.xaml.cs">
+      <DependentUpon>%(Filename)</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB130100\MB130110Page.xaml.cs">
+      <DependentUpon>MB130110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB130100\MB130120Page.xaml.cs">
+      <DependentUpon>MB130120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB130100\MB130100Page.xaml.cs">
+      <DependentUpon>%(Filename)</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB130100\MB130100Page.xaml.cs">
+      <DependentUpon>%(Filename)</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB140100\MB140120Page.xaml.cs">
+      <DependentUpon>MB140120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB140100\MB140110Page.xaml.cs">
+      <DependentUpon>MB140110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB150100\MB140100Page.xaml.cs">
+      <DependentUpon>%(Filename)</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB150100\MB140110Page.xaml.cs">
+      <DependentUpon>%(Filename)</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB140100\MB140100Page.xaml.cs">
+      <DependentUpon>MB140100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB110100\MB110110Page.xaml.cs">
+      <DependentUpon>MB110110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB110100\MB110100Page.xaml.cs">
+      <DependentUpon>MB110100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB070100\MB070100Page.xaml.cs">
+      <DependentUpon>MB070100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB070100\MB070110Page.xaml.cs">
+      <DependentUpon>MB070110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB070100\MB070120Page.xaml.cs">
+      <DependentUpon>MB070120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB080100\MB080100Page.xaml.cs">
+      <DependentUpon>MB080100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB080100\MB080110Page.xaml.cs">
+      <DependentUpon>MB080110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB090100\MB090130Page.xaml.cs">
+      <DependentUpon>MB090130Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB100100\MB100110Page.xaml.cs">
+      <DependentUpon>MB100110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB100100\MB100140Page.xaml.cs">
+      <DependentUpon>MB100140Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB100100\MB100130Page.xaml.cs">
+      <DependentUpon>MB100130Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB100100\MB100120Page.xaml.cs">
+      <DependentUpon>MB100120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB160100\MB160200Page.xaml.cs">
+      <DependentUpon>MB160200Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB160100\MB160140Page.xaml.cs">
+      <DependentUpon>MB160140Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB180100\MB180100Page.xaml.cs">
+      <DependentUpon>MB180100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB180100\MB180110Page.xaml.cs">
+      <DependentUpon>MB180110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB160100\MB160100Page.xaml.cs">
+      <DependentUpon>MB160100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB160100\MB160130Page.xaml.cs">
+      <DependentUpon>MB160130Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB160100\MB160120Page.xaml.cs">
+      <DependentUpon>MB160120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB160100\MB160110Page.xaml.cs">
+      <DependentUpon>MB160110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB200100\MB200100Page.xaml.cs">
+      <DependentUpon>MB200100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB200100\MB200110Page.xaml.cs">
+      <DependentUpon>MB200110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB300100\MB300100Page.xaml.cs">
+      <DependentUpon>MB300100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB300100\MB300110Page.xaml.cs">
+      <DependentUpon>MB300110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB400100\MB400100Page.xaml.cs">
+      <DependentUpon>MB400100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB500100\MB500120Page.xaml.cs">
+      <DependentUpon>MB500120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB500100\MB500110Page.xaml.cs">
+      <DependentUpon>MB500110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB500100\MB500100Page.xaml.cs">
+      <DependentUpon>MB500100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB600100\MB600100Page.xaml.cs">
+      <DependentUpon>MB600100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB600100\MB600110Page.xaml.cs">
+      <DependentUpon>MB600110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB700100\MB700120Page.xaml.cs">
+      <DependentUpon>MB700120Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB700100\MB700110Page.xaml.cs">
+      <DependentUpon>MB700110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\FontChangePage.xaml.cs">
+      <DependentUpon>FontChangePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB800100\MB800110Page.xaml.cs">
+      <DependentUpon>MB800110Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB800100\MB800100Page.xaml.cs">
+      <DependentUpon>MB800100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\UserChangePage.xaml.cs">
+      <DependentUpon>UserChangePage.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\LoginPage.xaml.cs">
+      <DependentUpon>LoginPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MainMenuPage.xaml.cs">
+      <DependentUpon>MainMenuPage.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB100100\MB100100Page.xaml.cs">
+      <DependentUpon>MB100100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\MB700100\MB700100Page.xaml.cs">
+      <DependentUpon>MB700100Page.xaml</DependentUpon>
+    </Compile>
+    <Compile Update="Views\SettingPage.xaml.cs">
+      <DependentUpon>SettingPage.xaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Views\MainMenuPage.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Views\MB200100\MB200100Page.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Views\MB200100\MB200110Page.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Views\SettingPage.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Views\View\ButtonEx.xaml">
+      <Generator>MSBuild:UpdateDesignTimeXaml</Generator>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\Base\BasePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\FontChangePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\LoginPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MainMenuPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB010100\MB010100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB010100\MB010110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB010100\MB010120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB010100\MB010130Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB010100\MB010140Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB020100\MB020100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB020100\MB020110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB030100\MB030100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB030100\MB030110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB040100\MB040100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB050100\MB050100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB050100\MB050110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB050100\MB050120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB050100\MB050130Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB060100\MB060100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB060100\MB060110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB060100\MB060140Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB070100\MB070100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB070100\MB070110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB070100\MB070120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB080100\MB080100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB080100\MB080110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB080100\MB080120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB090100\MB090100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB090100\MB090110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB090100\MB090120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB090100\MB090130Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB110100\MB110100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB110100\MB110110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB120100\MB120100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB120100\MB120110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB130100\MB130100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB130100\MB130110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB130100\MB130120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB140100\MB140100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB140100\MB140110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB140100\MB140120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB160100\MB160100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB160100\MB160110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB160100\MB160120Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB160100\MB160130Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB170100\MB170100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB170100\MB170110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB180100\MB180100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB180100\MB180110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB190100\MB190100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB200100\MB200100Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\MB200100\MB200110Page.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\NoticePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\SettingPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\UserChangePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\View\ButtonEx.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\View\EntryEx.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\View\GroupedSwitchV2.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+    <None Update="Views\View\LabelEx.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "719993949964",
+    "project_id": "testpushnotification-38653",
+    "storage_bucket": "testpushnotification-38653.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719993949964:android:2b0b8329b06e7709130329",
+        "android_client_info": {
+          "package_name": "com.factmes.factpda_hana"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "719993949964-k4oso67et4vl9rggrfv23gn70j3mt9a6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUtNX1MMStfbdaXpkIRoTfgPGqPtao4q8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "719993949964-k4oso67et4vl9rggrfv23gn70j3mt9a6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

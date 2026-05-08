@@ -1,0 +1,774 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{76A269C0-439C-4DD2-AB33-77267A95A587}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GMINMES.View</RootNamespace>
+    <AssemblyName>GMINMES.View</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <PublishUrl>게시\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Dev\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;DEV</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Dev\</OutputPath>
+    <DefineConstants>TRACE;DEBUG;DEV</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="DevExpress.BonusSkins.v18.1" />
+    <Reference Include="DevExpress.Charts.Designer.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Charts.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Sparkline.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.TreeMap.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeMap.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Dashboard.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Web.Resources.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Dashboard.v18.1.Web.WebForms, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Dashboard.v18.1.Web, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Dashboard.v18.1.Win, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Images.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.PivotGrid.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Export, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Spreadsheet.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v18.1" />
+    <Reference Include="DevExpress.Utils.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Web, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Wizard, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v18.1" />
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraSpreadsheet.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\Program Files (x86)\Microsoft Visual Studio\Shared\Visual Studio Tools for Office\PIA\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AprvView\AprvViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AprvView\AprvViewForm.Designer.cs">
+      <DependentUpon>AprvViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AprvView\AprvViewLib.cs" />
+    <Compile Include="BarControls\ErrorLogControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BarControls\ErrorLogControl.Designer.cs">
+      <DependentUpon>ErrorLogControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bases\BaseFindForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bases\BaseFindForm.Designer.cs">
+      <DependentUpon>BaseFindForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bases\BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bases\BaseForm.Designer.cs">
+      <DependentUpon>BaseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bases\BaseFormView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Bases\BaseFormView.Designer.cs">
+      <DependentUpon>BaseFormView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bases\BaseUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Bases\BaseUserControl.Designer.cs">
+      <DependentUpon>BaseUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\CodeHelp.cs" />
+    <Compile Include="CodeHelp\CodeHelpParam.cs" />
+    <Compile Include="CodeHelp\Enums\CodeHelpTypeEnum.cs" />
+    <Compile Include="CodeHelp\Forms\CodeHelpGridForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpGridForm.Designer.cs">
+      <DependentUpon>CodeHelpGridForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpPrdtCostFindForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpPrdtCostFindForm.Designer.cs">
+      <DependentUpon>CodeHelpPrdtCostFindForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpPrdtFindForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpPrdtFindForm.Designer.cs">
+      <DependentUpon>CodeHelpPrdtFindForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpPrdtSaleFindForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpPrdtSaleFindForm.Designer.cs">
+      <DependentUpon>CodeHelpPrdtSaleFindForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpTreeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CodeHelpTreeForm.Designer.cs">
+      <DependentUpon>CodeHelpTreeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CustomizationFormEx.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\CustomizationFormEx.designer.cs">
+      <DependentUpon>CustomizationFormEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\DocViewerRibbon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CodeHelp\Forms\DocViewerRibbon.Designer.cs">
+      <DependentUpon>DocViewerRibbon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CodeHelp\ICodeHelpParam.cs" />
+    <Compile Include="Controls\ButtonEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ButtonEditEx.Designer.cs">
+      <DependentUpon>ButtonEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ButtonEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ButtonEx.Designer.cs">
+      <DependentUpon>ButtonEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\CheckedComboBoxEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckedComboBoxEditEx.Designer.cs">
+      <DependentUpon>CheckedComboBoxEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\CheckEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckEditEx.Designer.cs">
+      <DependentUpon>CheckEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\CheckEditSearchEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckEditSearchEx.Designer.cs">
+      <DependentUpon>CheckEditSearchEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\CheckedListBoxControlEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\CheckedListBoxControlEx.Designer.cs">
+      <DependentUpon>CheckedListBoxControlEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\ComboBoxEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\ComboBoxEditEx.Designer.cs">
+      <DependentUpon>ComboBoxEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DateEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\DateEditEx.Designer.cs">
+      <DependentUpon>DateEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\DatePeriodEditEx.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\DatePeriodEditEx.Designer.cs">
+      <DependentUpon>DatePeriodEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\LayoutControlEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\LayoutControlEx.Designer.cs">
+      <DependentUpon>LayoutControlEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\LookUpEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\LookUpEditEx.Designer.cs">
+      <DependentUpon>LookUpEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\MemoEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\MemoEditEx.Designer.cs">
+      <DependentUpon>MemoEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\PanelControlEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\PanelControlEx.Designer.cs">
+      <DependentUpon>PanelControlEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\PivotGridEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\PivotGridEx.Designer.cs">
+      <DependentUpon>PivotGridEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\RadioGroupEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\RadioGroupEx.Designer.cs">
+      <DependentUpon>RadioGroupEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SearchLookUpEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SearchLookUpEditEx.Designer.cs">
+      <DependentUpon>SearchLookUpEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\SpinEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\SpinEditEx.Designer.cs">
+      <DependentUpon>SpinEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\TextEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\TextEditEx.Designer.cs">
+      <DependentUpon>TextEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\TreeListLookUpEditEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Controls\TreeListLookUpEditEx.Designer.cs">
+      <DependentUpon>TreeListLookUpEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\TreeListLookUpEditEx.Ext.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Enums\ButtonTypeEnum.cs" />
+    <Compile Include="Enums\DockStyleEnum.cs" />
+    <Compile Include="Enums\EditModeEnum.cs" />
+    <Compile Include="Etc\DataViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Etc\DataViewForm.Designer.cs">
+      <DependentUpon>DataViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Etc\FuncEx.cs" />
+    <Compile Include="Functions\BandedGridEx.cs" />
+    <Compile Include="Functions\ChartLib.cs" />
+    <Compile Include="Functions\CommonDataLoad.cs" />
+    <Compile Include="Functions\DataTableExtended.cs" />
+    <Compile Include="Functions\FileLib.cs" />
+    <Compile Include="Functions\LayoutLabelEx.cs" />
+    <Compile Include="Functions\SkinLib.cs" />
+    <Compile Include="GridControls\GridEx.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GridControls\GridEx.Designer.cs">
+      <DependentUpon>GridEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GridControls\GridEx.EventExt.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GridControls\GridEx.MenusExt.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GridControls\GridEx.Paging.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GridControls\GridEx.PrintExt.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GridControls\GridEx.RepositoryItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GridControls\KoreanEditorsLocalizer.cs" />
+    <Compile Include="GridControls\KoreanGridLocalizer.cs" />
+    <Compile Include="Handler\DomainResourceHandler.cs" />
+    <Compile Include="Handler\FormOpenLogHandler.cs" />
+    <Compile Include="Handler\LoginLogHandler.cs" />
+    <Compile Include="Handler\NavBarHandler.cs" />
+    <Compile Include="Helper\CertPwdForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helper\CertPwdForm.Designer.cs">
+      <DependentUpon>CertPwdForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\ErrorMsgBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helper\ErrorMsgBox.Designer.cs">
+      <DependentUpon>ErrorMsgBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\FormHelper.cs" />
+    <Compile Include="Helper\MsgBox.cs" />
+    <Compile Include="Helper\ProgressForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helper\ProgressForm.Designer.cs">
+      <DependentUpon>ProgressForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\SettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helper\SettingForm.Designer.cs">
+      <DependentUpon>SettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\SplashForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helper\SplashForm.Designer.cs">
+      <DependentUpon>SplashForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper\SplashManager.cs" />
+    <Compile Include="Helper\WaitWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helper\WaitWindow.Designer.cs">
+      <DependentUpon>WaitWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Interfaces\IBaseForm.cs" />
+    <Compile Include="Interfaces\IBaseFormView.cs" />
+    <Compile Include="Interfaces\IBaseView.cs" />
+    <Compile Include="Interfaces\IMainForm.cs" />
+    <Compile Include="Interfaces\IToolbar.cs" />
+    <Compile Include="Models\NavMenuItem.cs" />
+    <Compile Include="Models\ToolbarButtons.cs" />
+    <Compile Include="MsOffice\Access\AccessAdo.cs" />
+    <Compile Include="MsOffice\Excel\CellAddress.cs" />
+    <Compile Include="MsOffice\Excel\CellAddressException.cs" />
+    <Compile Include="MsOffice\Excel\ExcelAdo.cs" />
+    <Compile Include="MsOffice\Excel\ExcelFile.cs" />
+    <Compile Include="MsOffice\Excel\FixedFormatType.cs" />
+    <Compile Include="MsOffice\Excel\PivotTables.cs" />
+    <Compile Include="MsOffice\Excel\RangeAddress.cs" />
+    <Compile Include="MsOffice\Excel\RangeAddressCollection.cs" />
+    <Compile Include="MsOffice\Excel\Sheet.cs" />
+    <Compile Include="MsOffice\Excel\SheetCollection.cs" />
+    <Compile Include="MsOffice\Excel\Validations.cs" />
+    <Compile Include="MsOffice\Interface\IOfficeAdo.cs" />
+    <Compile Include="MsOffice\Interface\IOfficeFile.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Resources\ImageResource.Designer.cs" />
+    <Compile Include="TreeControls\TreeListEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TreeControls\TreeListEx.Designer.cs">
+      <DependentUpon>TreeListEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TreeControls\TreeListEx.Extended.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="TreeControls\TreeListExExportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TreeControls\TreeListExExportForm.Designer.cs">
+      <DependentUpon>TreeListExExportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TreeControls\TreeListExLib.cs" />
+    <Compile Include="Upload\UploadClass.cs" />
+    <Compile Include="Upload\UploadExcelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Upload\UploadExcelForm.Designer.cs">
+      <DependentUpon>UploadExcelForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Upload\UploadManager.cs" />
+    <Compile Include="UserControls\DigitalDisplayControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\DigitalDisplayControl.designer.cs">
+      <DependentUpon>DigitalDisplayControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\EditInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\EditInfo.Designer.cs">
+      <DependentUpon>EditInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\EditListView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\EditListView.Designer.cs">
+      <DependentUpon>EditListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\EditTreeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\EditTreeView.Designer.cs">
+      <DependentUpon>EditTreeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\FindTextEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\FindTextEdit.Designer.cs">
+      <DependentUpon>FindTextEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\KeypadControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\KeypadControl.Designer.cs" />
+    <Compile Include="UserControls\LabelStyle1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\LabelStyle1.Designer.cs">
+      <DependentUpon>LabelStyle1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\BomItemListControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\BomItemListControl.Designer.cs">
+      <DependentUpon>BomItemListControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\BomMakeControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\BomMakeControl.Designer.cs">
+      <DependentUpon>BomMakeControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\MaterialRequestControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\MaterialRequestControl.Designer.cs">
+      <DependentUpon>MaterialRequestControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Validations\CustomValidationRule.cs" />
+    <Compile Include="ZipCode\ZipCodeEditEx.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ZipCode\ZipCodeEditEx.Designer.cs">
+      <DependentUpon>ZipCodeEditEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ZipCode\ZipCodeFindEx.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ZipCode\ZipCodeFindEx.Designer.cs">
+      <DependentUpon>ZipCodeFindEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ZipCode\ZipCodeFindForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZipCode\ZipCodeFindForm.Designer.cs">
+      <DependentUpon>ZipCodeFindForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ZipCode\ZipCodeHelper.cs" />
+    <EmbeddedResource Include="AprvView\AprvViewForm.resx">
+      <DependentUpon>AprvViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarControls\ErrorLogControl.resx">
+      <DependentUpon>ErrorLogControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bases\BaseFindForm.resx">
+      <DependentUpon>BaseFindForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bases\BaseForm.resx">
+      <DependentUpon>BaseForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bases\BaseFormView.resx">
+      <DependentUpon>BaseFormView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bases\BaseUserControl.resx">
+      <DependentUpon>BaseUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeHelp\Forms\CodeHelpGridForm.resx">
+      <DependentUpon>CodeHelpGridForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeHelp\Forms\CodeHelpPrdtCostFindForm.resx">
+      <DependentUpon>CodeHelpPrdtCostFindForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeHelp\Forms\CodeHelpPrdtFindForm.resx">
+      <DependentUpon>CodeHelpPrdtFindForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeHelp\Forms\CodeHelpPrdtSaleFindForm.resx">
+      <DependentUpon>CodeHelpPrdtSaleFindForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeHelp\Forms\CodeHelpTreeForm.resx">
+      <DependentUpon>CodeHelpTreeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeHelp\Forms\CustomizationFormEx.resx">
+      <DependentUpon>CustomizationFormEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CodeHelp\Forms\DocViewerRibbon.resx">
+      <DependentUpon>DocViewerRibbon.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CheckEditEx.resx">
+      <DependentUpon>CheckEditEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\CheckEditSearchEx.resx">
+      <DependentUpon>CheckEditSearchEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\DatePeriodEditEx.resx">
+      <DependentUpon>DatePeriodEditEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Etc\DataViewForm.resx">
+      <DependentUpon>DataViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GridControls\GridEx.resx">
+      <DependentUpon>GridEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helper\CertPwdForm.resx">
+      <DependentUpon>CertPwdForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helper\ErrorMsgBox.resx">
+      <DependentUpon>ErrorMsgBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helper\ProgressForm.resx">
+      <DependentUpon>ProgressForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helper\SettingForm.resx">
+      <DependentUpon>SettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helper\SplashForm.resx">
+      <DependentUpon>SplashForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helper\WaitWindow.resx">
+      <DependentUpon>WaitWindow.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\ImageResource.resx" />
+    <EmbeddedResource Include="TreeControls\TreeListExExportForm.resx">
+      <DependentUpon>TreeListExExportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Upload\UploadExcelForm.resx">
+      <DependentUpon>UploadExcelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\DigitalDisplayControl.resx">
+      <DependentUpon>DigitalDisplayControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\EditInfo.resx">
+      <DependentUpon>EditInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\EditListView.resx">
+      <DependentUpon>EditListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\EditTreeView.resx">
+      <DependentUpon>EditTreeView.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\FindTextEdit.resx">
+      <DependentUpon>FindTextEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\KeypadControl.resx" />
+    <EmbeddedResource Include="UserControls\LabelStyle1.resx">
+      <DependentUpon>LabelStyle1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\BomItemListControl.resx">
+      <DependentUpon>BomItemListControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\BomMakeControl.resx">
+      <DependentUpon>BomMakeControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\MaterialRequestControl.resx">
+      <DependentUpon>MaterialRequestControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZipCode\ZipCodeEditEx.resx">
+      <DependentUpon>ZipCodeEditEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZipCode\ZipCodeFindEx.resx">
+      <DependentUpon>ZipCodeFindEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZipCode\ZipCodeFindForm.resx">
+      <DependentUpon>ZipCodeFindForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5%28x86 및 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GMINMES.CL\GMINMES.CL.csproj">
+      <Project>{6d4c5e25-88f4-46c3-a301-2f91ff579ac0}</Project>
+      <Name>GMINMES.CL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Models\GMINMES.Models.csproj">
+      <Project>{be2cd573-4126-4799-9f3a-54f18764251f}</Project>
+      <Name>GMINMES.Models</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Util\GMINMES.Util.csproj">
+      <Project>{c909cfb9-8454-47e8-b2d2-8bd341d7f856}</Project>
+      <Name>GMINMES.Util</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Common\GMINMES.Win.Comm.csproj">
+      <Project>{44303271-06b1-47cb-960f-0c17fa9c1a04}</Project>
+      <Name>GMINMES.Win.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Utils\GMINMES.Win.Utils.csproj">
+      <Project>{777d6ca2-eac4-40f2-9fdb-23b0a3bb76b0}</Project>
+      <Name>GMINMES.Win.Utils</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\FactERPLoad.png" />
+    <Content Include="Resources\IcoLogin.png" />
+    <Content Include="Resources\intellibiz_logo_c.png" />
+    <Content Include="Resources\loading.png" />
+    <None Include="Resources\loading1.png" />
+    <Content Include="Resources\loading_top.png" />
+    <Content Include="Resources\logo FACT ERP.png" />
+    <Content Include="Resources\logo-fact-MES.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

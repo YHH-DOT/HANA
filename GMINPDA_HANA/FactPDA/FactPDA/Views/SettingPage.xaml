@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage  xmlns="http://xamarin.com/schemas/2014/forms"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+                x:Class="FactPDA.Views.SettingPage"
+                Title="환경설정">
+    
+    <ContentPage.Content>
+        <StackLayout>
+            
+            <!-- 접속전 암호확인 -->
+            <StackLayout IsVisible="True" x:Name="layPass" VerticalOptions="Center">
+                <fact:LabelEx Value="비밀번호 확인" Grid.Row="0" Grid.Column="0" CellType="GridCaptionNT"></fact:LabelEx>
+                <Frame BackgroundColor="#effbe8">
+                    <Entry IsPassword="True" x:Name="txtPassword" Placeholder="비밀번호를 입력하여 주십시오."></Entry>
+                </Frame>               
+                
+                <StackLayout Orientation="Horizontal" VerticalOptions="End" AnchorY="100" HorizontalOptions="End" Margin="0,10,0,0">
+                    <Button Text="확인" Grid.Row="10" Grid.Column="0" Clicked="btnValiPass_Clicked" BackgroundColor="#000066" TextColor="#ffffff" ></Button>
+                    <Button Text="취소" Grid.Row="10" Grid.Column="1" Clicked="btnClose_Clicked" BackgroundColor="#000066" TextColor="#ffffff" Margin="10,0,10,0"></Button>
+                </StackLayout>
+            </StackLayout>
+
+            <!-- 설정화면 -->
+            <StackLayout IsVisible="False" x:Name="layConfig">                
+                <fact:LabelEx Value="서버설정" CellType="GridCaptionNT"></fact:LabelEx>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="0.2*"></ColumnDefinition>
+                        <ColumnDefinition Width="0.2*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <fact:LabelEx Value="DB접속정보" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" CellType="GridCaption"></fact:LabelEx>
+                    <Frame Grid.Row="0" Grid.Column="2">
+                        <StackLayout Orientation="Horizontal" HorizontalOptions="Start">
+                            <fact:RadioButtonEx x:Name="rdoCHEK_DbInfo_1" Text=" 운영" StyleId = "REAL" TextColor="#000000"   Margin="10,0,10,0"></fact:RadioButtonEx>
+                            <fact:RadioButtonEx x:Name="rdoCHEK_DbInfo_2" Text=" 테스트" StyleId = "TEST" TextColor="#000000" Margin="0,0,10,0"></fact:RadioButtonEx>
+                        </StackLayout>
+                    </Frame>
+                    
+                    <fact:LabelEx Value="웹서버" Grid.Row="1" Grid.Column="0" Grid.RowSpan="4" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Value="서버정보" Grid.Row="1" Grid.Column="1" CellType="GridCaption"></fact:LabelEx>
+                    <Frame Grid.Row="1" Grid.Column="2">
+                        <StackLayout Orientation="Horizontal" HorizontalOptions="Start">
+                            <fact:RadioButtonEx x:Name="rdoCHEK_SevInfo_1" Text=" 운영" StyleId = "REAL" TextColor="#000000"   Margin="10,0,10,0"></fact:RadioButtonEx>
+                            <fact:RadioButtonEx x:Name="rdoCHEK_SevInfo_2" Text=" 테스트" StyleId = "TEST" TextColor="#000000" Margin="0,0,10,0"></fact:RadioButtonEx>
+                            <fact:RadioButtonEx x:Name="rdoCHEK_SevInfo_3" Text=" 디버그" StyleId = "DEBUG" TextColor="#000000" Margin="0,0,10,0"></fact:RadioButtonEx>
+                        </StackLayout>
+                    </Frame>
+                    <fact:LabelEx Value="운영서버주소" Grid.Row="2" Grid.Column="1" CellType="GridCaption"></fact:LabelEx>
+                    <Frame Grid.Row="2" Grid.Column="2">
+                        <Entry x:Name="txtRealServer"></Entry>
+                    </Frame>                    
+
+                    <fact:LabelEx Value="테스트서버" Grid.Row="3" Grid.Column="1" CellType="GridCaption"></fact:LabelEx>
+                    <Frame Grid.Row="3" Grid.Column="2">
+                        <Entry x:Name="txtTestServer"></Entry>
+                    </Frame>                    
+
+                    <fact:LabelEx Value="디버그서버" Grid.Row="4" Grid.Column="1" CellType="GridCaption"></fact:LabelEx>
+                    <Frame Grid.Row="4" Grid.Column="2">
+                        <Entry x:Name="txtDebugServer"></Entry>    
+                    </Frame>                    
+
+                    <fact:LabelEx Value="폰트크기" Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2" CellType="GridCaption"></fact:LabelEx>
+                    <Frame Grid.Row="5" Grid.Column="2">
+                        <Entry x:Name="txtFontSize" Keyboard="Numeric"></Entry>    
+                    </Frame>
+                    
+                </Grid>
+                <StackLayout Orientation="Horizontal" VerticalOptions="End" AnchorY="100" HorizontalOptions="End"  Margin="0, 10, 0, 0">
+                    <Button Text="저장" Grid.Row="10" Grid.Column="0" Clicked="btnSave_Clicked"  BackgroundColor="#000066" TextColor="#ffffff"></Button>
+                    <Button Text="취소" Grid.Row="10" Grid.Column="1" Clicked="btnClose_Clicked" BackgroundColor="#000066" TextColor="#ffffff" Margin="10,0,10,0"></Button>
+                </StackLayout>
+            </StackLayout>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

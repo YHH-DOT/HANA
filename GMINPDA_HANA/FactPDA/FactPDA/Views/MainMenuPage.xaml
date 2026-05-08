@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               xmlns:local="clr-namespace:FactPDA.Views"
+               x:Class="FactPDA.Views.MainMenuPage">
+
+    <ContentPage.Content BackgroundColor="#ffffff">
+        <ScrollView>
+            <StackLayout HorizontalOptions="FillAndExpand"  BackgroundColor="#ffffff" Margin="0" Padding="0,0,0,0" >
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="150"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="40"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <!--로고-->
+                    <Image Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="6" VerticalOptions="Center" Source="orog_mobile" Aspect="AspectFit"></Image>
+                    
+                    <!--실적등록-->
+                    <Image Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"  x:Name="main_icon01" Source="icon_01.png" Aspect="Fill" ></Image>
+                    <!--구매입고-->                   
+                    <Image Grid.Row="1" Grid.Column="2" Grid.ColumnSpan="2" x:Name="main_icon05" Source="icon_05.png"  Aspect="Fill"></Image>
+                    <!--수입검사-->                  
+                    <Image Grid.Row="1" Grid.Column="4" Grid.ColumnSpan="2" x:Name="main_icon20" Source="icon_20.png" Aspect="Fill"></Image>
+                    <!--납품출고-->                    
+                    <Image Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" x:Name="main_icon06" Source="icon_06.png" Aspect="Fill"></Image>
+                    <!--자재출고-->                    
+                    <Image Grid.Row="2" Grid.Column="2" Grid.ColumnSpan="2" x:Name="main_icon19" Source="icon_19.png" Aspect="Fill"></Image>
+                    <!--재고조회-->                   
+                    <Image Grid.Row="2" Grid.Column="4" Grid.ColumnSpan="2" x:Name="main_icon07" Source="icon_07.png" Aspect="Fill"></Image>
+                    <!--설비관리-->                    
+                    <Image Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" x:Name="main_icon08" Source="icon_08.png" Aspect="Fill"></Image>
+                    <!--방충방서-->                  
+                    <Image Grid.Row="3" Grid.Column="2" Grid.ColumnSpan="2" x:Name="main_icon18" Source="icon_18.png"  Aspect="Fill"></Image>
+                    <!--공지사항-->
+                    <Image Grid.Row="3" Grid.Column="4" Grid.ColumnSpan="2" x:Name="main_icon17" Source="icon_17.png" Aspect="Fill"></Image>
+                    <!--HACCP문서-->
+                    <Image Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="3" x:Name="main_icon16" Source="icon_16.png" Aspect="Fill"></Image>
+                    <!--HACCP문서-->
+                    <Image Grid.Row="4" Grid.Column="3" Grid.ColumnSpan="3" x:Name="main_icon21" Source="icon_21.png" Aspect="Fill"></Image>
+                    
+                    <Label Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="6" Text="Copyright(c) 2019 GMIN ALL RIGHT RESERVED" HorizontalTextAlignment="Center"
+                       BackgroundColor="#DDDDDD" ></Label>
+                </Grid>
+            </StackLayout>
+        </ScrollView>
+    </ContentPage.Content>
+</fact:BasePage>
+    
+    
+    

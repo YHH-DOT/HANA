@@ -1,0 +1,1055 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               xmlns:factv="clr-namespace:FactPDA.Views"
+               x:Class="FactPDA.Views.MB020110Page"
+               Title="공정검사등록">
+
+    <ContentPage.Content>
+
+        <Grid VerticalOptions="FillAndExpand"  >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition x:Name="hghBUTTONROW" Height="50"></RowDefinition>
+            </Grid.RowDefinitions>
+
+            <ScrollView>
+                <!-- 업무처리영역 시작-->
+                <Grid Grid.Row="0" VerticalOptions="FillAndExpand">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <RowDefinition Height="AUTO"></RowDefinition>
+                        <!-- 키보드영역 확보용 2칸-->
+                        <RowDefinition Height="*"></RowDefinition>
+                        <RowDefinition Height="*"></RowDefinition>
+
+
+
+
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="0.5*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="0.5*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="공정" CellType="GridCaptionEp" LabelHorizontalTextAlignment="End"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Value="{Binding SelectedItemMaster.PROC_NM}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="2" Value="지시수량" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="3" Value="{Binding SelectedItemMaster.PDIR_QTY, StringFormat=' {0:N0}'}" CellType="GridData" LabelHorizontalTextAlignment="End"></fact:LabelEx>
+
+                    <fact:LabelEx Grid.Row="1" Grid.Column="0" Value="작지번호" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3" Value="{Binding SelectedItemMaster.PDIR_NO_SQ}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+
+                    <fact:LabelEx Grid.Row="2" Grid.Column="0" Value="품목코드" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="3" Value="{Binding SelectedItemMaster.ITEM_CD}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+
+                    <fact:LabelEx Grid.Row="3" Grid.Column="0" Value="품명" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="3"  Value="{Binding SelectedItemMaster.ITEM_NM }" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+
+                    <fact:LabelEx Grid.Row="4" Grid.Column="0" Value="리비전" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="4" Grid.Column="1" Grid.ColumnSpan="3"  Value="{Binding SelectedItemMaster.ITEM_RV }" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+
+                    <fact:LabelEx Grid.Row="5" Grid.Column="0" Value="설비" CellType="GridCaptionEp"></fact:LabelEx>
+                    <Frame Grid.Row="5" Grid.Column="1" Grid.ColumnSpan="3"  BackgroundColor="#effbe8">
+                        <Picker x:Name="picEQUI_CD" ItemsSource="{Binding CODEHELP_EQUI_CD_Items}" SelectedItem="{Binding Selected_EQUI_CD, Mode=TwoWay}" >
+                            <Picker.ItemDisplayBinding>
+                                <Binding Path="EQUI_NM"/>
+                            </Picker.ItemDisplayBinding>
+                        </Picker>
+                    </Frame>
+                        
+                    <fact:LabelEx Grid.Row="6" Grid.Column="0" Value="작업일자" CellType="GridCaptionEp"></fact:LabelEx>
+                    <Frame Grid.Row="6" Grid.Column="1" Grid.ColumnSpan="3" BackgroundColor="#effbe8">
+                        <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand">
+                            <DatePicker x:Name="dteWORK_DT" Format="yyyy-MM-dd">
+                            </DatePicker>
+                            <TimePicker x:Name="tmeWORK_DT_TIME" Format="HH:mm">
+                            </TimePicker>
+                        </StackLayout>
+                    </Frame>                    
+                    
+
+                    <fact:LabelEx Grid.Row="7" Grid.Column="0" Value="항목구분" CellType="GridCaptionEp"></fact:LabelEx>
+                    <Frame Grid.Row="7" Grid.Column="1" BackgroundColor="#effbe8">
+                        <Picker x:Name="picISPI_CLS" ItemsSource="{Binding CODEHELP_ISPI_CLS_Items}"  SelectedItem="{Binding Selected_ISPI_CLS, Mode=TwoWay}" >
+                            <Picker.ItemDisplayBinding>
+                                <Binding Path="NM"/>
+                            </Picker.ItemDisplayBinding>
+                        </Picker>
+                    </Frame>
+                    
+                    <fact:LabelEx Grid.Row="7" Grid.Column="2" Value="검사구분" CellType="GridCaptionEp"></fact:LabelEx>
+                    <Frame Grid.Row="7" Grid.Column="3" BackgroundColor="#effbe8">
+                        <Picker x:Name="picISPT_CLS" ItemsSource="{Binding CODEHELP_ISPT_CLS_Items}"  SelectedItem="{Binding Selected_ISPT_CLS, Mode=TwoWay}" >
+                            <Picker.ItemDisplayBinding>
+                                <Binding Path="NM"/>
+                            </Picker.ItemDisplayBinding>
+                        </Picker>
+                    </Frame>                    
+
+                    
+                    
+                    
+                    
+                    
+                    <!--공정검사항목-->
+                    <StackLayout Grid.Row="8" Grid.Column="0" Grid.ColumnSpan="4">
+                        <Grid  x:Name="ROW100" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1001" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2">
+                                <Entry x:Name="ROW1002" Keyboard="Numeric" BackgroundColor="#effbe8" />
+                            </Frame>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1003" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW110" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1101" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW1102" Keyboard="Numeric" />    
+                            </Frame>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1103" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW120" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1201" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW1202" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1203" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW130" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1301" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW1302" Keyboard="Numeric" />   
+                            </Frame>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1303" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW140" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1401" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2">
+                                <Entry x:Name="ROW1402" Keyboard="Numeric" BackgroundColor="#effbe8" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1403" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW150" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1501" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2">
+                                <Entry x:Name="ROW1502" Keyboard="Numeric" BackgroundColor="#effbe8" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1503" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW160" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1601" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8" Margin="10,0,0,0">                                
+                                <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <fact:RadioButtonEx x:Name="ROW1602Y" Text=" 양품" TextColor="#000000" StyleId = "Y" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                    <fact:RadioButtonEx x:Name="ROW1602N" Text=" 불량" TextColor="#000000" StyleId = "N" ></fact:RadioButtonEx>
+                                </StackLayout>
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1603" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW170" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1701" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2">
+                                <Entry x:Name="ROW1702" Keyboard="Numeric" BackgroundColor="#effbe8" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1703" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW180" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1801" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" >
+                                <Entry x:Name="ROW1802" Keyboard="Numeric" BackgroundColor="#effbe8" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1803" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW190" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW1901" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">                                
+                                <StackLayout  Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <fact:RadioButtonEx x:Name="ROW1902Y" Text=" 양품" TextColor="#000000" StyleId = "Y" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                    <fact:RadioButtonEx x:Name="ROW1902N" Text=" 불량" TextColor="#000000" StyleId = "N" ></fact:RadioButtonEx>
+                                </StackLayout>
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW1903" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW200" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2001" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">                                
+                                <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <fact:RadioButtonEx x:Name="ROW2002Y" Text=" 양품" TextColor="#000000" StyleId = "Y" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                    <fact:RadioButtonEx x:Name="ROW2002N" Text=" 불량" TextColor="#000000" StyleId = "N" ></fact:RadioButtonEx>
+                                </StackLayout>
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2003" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW210" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2101" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW2102" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2103" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW220" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2201" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW2202" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2203" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW230" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2301" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW2302" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2303" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW240" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2401" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW2402" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2403" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW250" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2501" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW2502" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2503" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW260" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2601" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW2602" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2603" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW270" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2701" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW2702" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2703" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW280" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2801" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8" >
+                                <Entry x:Name="ROW2802" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2803" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW290" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW2901" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8" >
+                                <Entry x:Name="ROW2902" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW2903" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW300" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3001" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW3002" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3003" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW310" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3101" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2"  BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW3102" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3103" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW320" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3201" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW3202" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3203" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW330" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3301" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW3302" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3303" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW340" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3401" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW3402" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3403" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW350" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3501" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW3502" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3503" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW360" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3601" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW3602" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3603" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW370" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3701" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <fact:RadioButtonEx x:Name="ROW3702Y" Text=" 양품" TextColor="#000000" StyleId = "Y" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                    <fact:RadioButtonEx x:Name="ROW3702N" Text=" 불량" TextColor="#000000" StyleId = "N" ></fact:RadioButtonEx>
+                                </StackLayout>
+                            </Frame>                                                        
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3703" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW380" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3801" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <fact:RadioButtonEx x:Name="ROW3802Y" Text=" 양품" TextColor="#000000" StyleId = "Y" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                    <fact:RadioButtonEx x:Name="ROW3802N" Text=" 불량" TextColor="#000000" StyleId = "N" ></fact:RadioButtonEx>
+                                </StackLayout>
+                            </Frame>                                                        
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3803" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW390" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW3901" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">                                
+                                <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <fact:RadioButtonEx x:Name="ROW3902Y" Text=" 완료" TextColor="#000000" StyleId = "Y" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                    <fact:RadioButtonEx x:Name="ROW3902N" Text=" 안함" TextColor="#000000" StyleId = "N" ></fact:RadioButtonEx>
+                                </StackLayout>
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW3903" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW400" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4001" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4002" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4003" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW410" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4101" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4102" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4103" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW420" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4201" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4202" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4203" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW430" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4301" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" BackgroundColor="#effbe8">                                
+                                <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <fact:RadioButtonEx x:Name="ROW4302Y" Text=" 완료" TextColor="#000000" StyleId = "Y" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                    <fact:RadioButtonEx x:Name="ROW4302N" Text=" 안함" TextColor="#000000" StyleId = "N" ></fact:RadioButtonEx>
+                                </StackLayout>
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4303" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW440" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4401" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4402" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4403" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW450" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4501" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4502" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4503" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW460" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4601" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2"  BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4602" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4603" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW470" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4701" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4702" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4703" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW480" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4801" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry Grid.Row="0" x:Name="ROW4802" Keyboard="Numeric" />    
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4803" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW490" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW4901" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW4902" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW4903" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW500" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5001" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5002" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5003" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW510" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5101" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5102" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5103" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW520" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5201" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5202" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5203" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW530" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5301" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5302" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5303" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW540" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5401" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5402" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5403" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW550" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5501" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5502" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5503" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW560" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5601" CellType="GridCaptionEp"></fact:LabelEx>
+                            <!--
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2">
+                                <Entry x:Name="ROW5602" Text="" Keyboard="Numeric" HorizontalTextAlignment="Start" BackgroundColor="#effbe8">
+                                    <Entry.Behaviors>
+                                        <factv:DateMaskBehavior />
+                                        <factv:EntryLengthValidator MaxLength="10"/>
+                                    </Entry.Behaviors>
+                                </Entry>
+                                <Button Text="오늘" Clicked="btnDateNow_Clicked"></Button>
+                                <Button Text="지움" Clicked="btnDateCls_Clicked"></Button>
+                            </Frame>
+                            -->
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">                                
+                                <StackLayout Orientation="Horizontal" BackgroundColor="Transparent" HorizontalOptions="StartAndExpand" VerticalOptions="CenterAndExpand">
+                                    <DatePicker x:Name="ROW5602" Format="yyyy-MM-dd">
+                                    </DatePicker>
+                                </StackLayout>
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5603" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW570" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5701" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2"   BackgroundColor="#effbe8">
+                                <Picker x:Name="ROW5702" ItemsSource="{Binding CODEHELP_EMP_NO_Items}"  SelectedItem="{Binding Selected_EMP_NO, Mode=TwoWay}" >
+                                    <Picker.ItemDisplayBinding>
+                                        <Binding Path="NM"/>
+                                    </Picker.ItemDisplayBinding>
+                                </Picker>
+                            </Frame>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5703" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW580" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5801" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5802" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5803" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW590" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW5901" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW5902" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW5903" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW600" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW6001" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW6002" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW6003" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+
+                        <Grid  x:Name="ROW610" IsVisible="False" VerticalOptions="Start">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="AUTO"></RowDefinition>
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="0.7*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                <ColumnDefinition Width="*"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="항목10" x:Name="ROW6101" CellType="GridCaptionEp"></fact:LabelEx>
+                            <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" BackgroundColor="#effbe8">
+                                <Entry x:Name="ROW6102" Keyboard="Numeric" />
+                            </Frame>                            
+                            <fact:LabelEx Grid.Row="0" Grid.Column="3" x:Name="ROW6103" Value="" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                        </Grid>
+                    </StackLayout>
+                </Grid>
+                <!-- 업무처리영역 종료-->
+            </ScrollView>
+
+            <!-- 처리버튼영역 시작-->
+            <Grid Grid.Row="1" ColumnSpacing="5" BackgroundColor="#c1c1c1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="3" Text="저장" Clicked="btnSavProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="4" Text="닫기" Clicked="btnRtnProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+            </Grid>
+            <!-- 처리버튼영역 종료-->
+        </Grid>
+    </ContentPage.Content>
+</fact:BasePage>
+ 
+ 

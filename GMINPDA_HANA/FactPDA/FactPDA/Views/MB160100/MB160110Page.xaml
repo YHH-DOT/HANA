@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               xmlns:widget="clr-namespace:Android.Widget;assembly=Mono.Android"
+               xmlns:fact1="clr-namespace:FactPDA.Views"
+               x:Class="FactPDA.Views.MB160110Page"
+               Title="이물관리">
+
+    <ContentPage.Content>
+        <StackLayout x:Name="layout">
+            <!-- 리스트 Head -->
+            <StackLayout>
+                <Grid VerticalOptions="FillAndExpand"  >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="점검구분" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" Value="{Binding SelectedItemMaster.CHEK_CLS_NM}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="1" Grid.Column="0" Value="작업일자" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="1" Grid.Column="1" Value="{Binding SelectedItemMaster.CHEK_DT}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                    <!--TODO:전체선택 버튼 구현해야함-->
+                    <Frame Grid.Row="1" Grid.Column="2" Grid.ColumnSpan="1">
+                        <StackLayout Orientation="Horizontal">
+                            <Button x:Name="btnSelect_ALL" Text="전체적합" Clicked="btnSelect_Clicked"></Button>
+                        </StackLayout>
+
+                    </Frame>
+                </Grid>
+            </StackLayout>
+
+            <!-- 리스트 Head -->
+            <StackLayout Margin="0,5,0,0">
+                <Grid VerticalOptions="FillAndExpand"  >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="1.3*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" Value="대상" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="2" Grid.ColumnSpan="2" Value="내용" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="4" Value="확인항목" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="5" Value="특이사항" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="6" Value="조치사항" CellType="GridCaption"></fact:LabelEx>
+                </Grid>
+            </StackLayout>
+            <!-- 리스트 Detail -->
+            <ListView x:Name="listView"
+                      SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                      ItemsSource="{Binding Items}"
+                      HasUnevenRows="True"
+                      SeparatorColor="Transparent"
+                      IsPullToRefreshEnabled="False">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell x:Name="viewCell">
+                            <StackLayout BackgroundColor="{Binding IsSelected,  Converter={StaticResource SelectBoolToColorConverter}}" Padding="2">
+                                <Grid VerticalOptions="FillAndExpand"  >
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="140"></RowDefinition >
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="1.3*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                    </Grid.ColumnDefinitions>
+
+                                    <!--<fact:LabelEx Grid.Row="0" Grid.Column="0" CellType="GridData" Value="{Binding CHEK_COD}"></fact:LabelEx> 항목코드-->
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" CellType="GridData" Value="{Binding CHEK_ITEM_NM1}" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="2" Grid.ColumnSpan="2" CellType="GridData" Value="{Binding CHEK_ITEM_NM2}"></fact:LabelEx>
+                                    <StackLayout Grid.Row="0" Grid.Column="4" Orientation="Horizontal"  BackgroundColor="#effbe8"></StackLayout>
+                                    <Frame Grid.Row="0" Grid.Column="4" BackgroundColor="#effbe8">
+                                        <StackLayout Orientation="Horizontal" HorizontalOptions="Center">
+                                            <fact:RadioButtonEx x:Name="rdoCHEK_CLS_1" Text=" O" IsToggled ="{Binding rdoCHEK_CLS_1}" StyleId = "10" TextColor="#000000" Toggled="OnRadioButtonToggled" BindingContextChanged="RdoCHEK_CLS_1_BindingContextChanged" Margin="0,0,10,0"></fact:RadioButtonEx>
+                                            <fact:RadioButtonEx x:Name="rdoCHEK_CLS_2" Text=" X" IsToggled ="{Binding rdoCHEK_CLS_2}" StyleId = "20" TextColor="#000000" Toggled="OnRadioButtonToggled" BindingContextChanged="RdoCHEK_CLS_2_BindingContextChanged"></fact:RadioButtonEx>
+                                        </StackLayout>
+                                    </Frame>
+                                    <Frame Grid.Row="0" Grid.Column="5" BackgroundColor="#effbe8">
+                                        <Entry Text="{Binding DEV_DATA}" HorizontalTextAlignment="Start" MaxLength="200"></Entry>
+                                    </Frame>
+                                    <Frame Grid.Row="0" Grid.Column="6" BackgroundColor="#effbe8">
+                                        <Entry Text="{Binding IMP_DATA}" HorizontalTextAlignment="Start" MaxLength="200"></Entry>
+                                    </Frame>
+                                </Grid>
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <!-- 버튼처리영역 -->
+            <Grid VerticalOptions="EndAndExpand" ColumnSpacing="5" BackgroundColor="#c1c1c1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+
+                </Grid.ColumnDefinitions>
+
+                <fact:ButtonEx Grid.Row="0" Grid.Column="3" Text="저장" Clicked="OnSaveClicked"      CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="4" Text="닫기" Clicked="btnRtnProc_Clicked"      CellType="EndBtn"></fact:ButtonEx>
+            </Grid>
+        </StackLayout>
+    </ContentPage.Content>
+</fact:BasePage>
+ 
+ 

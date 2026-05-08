@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ContentView xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+             x:Class="FactPDA.Views.GroupedSwitchV2">
+    <ContentView.Content>
+        <fact:RepeaterView NoOfColumns="2" x:Name="listView" >
+
+            <fact:RepeaterView.ItemTemplate>
+                <DataTemplate>
+                    <StackLayout Orientation="Horizontal" VerticalOptions="CenterAndExpand">
+                        <Label Text="{Binding NM}" VerticalOptions="CenterAndExpand" />
+                        <fact:SwitchEx VerticalOptions="CenterAndExpand"
+                            IsToggled="{Binding IsSelected}" 
+                            GroupContext="{Binding ItemsSource, Source={x:Reference listView}}" />
+                    </StackLayout>
+                </DataTemplate>
+            </fact:RepeaterView.ItemTemplate>
+
+        </fact:RepeaterView>
+
+    </ContentView.Content>
+</ContentView>

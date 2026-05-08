@@ -1,0 +1,327 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MenuBandFrameLeftFix" xml:space="preserve">
+    <value>그룹 좌측에 틀 고정</value>
+  </data>
+  <data name="MenuBandFrameRightFix" xml:space="preserve">
+    <value>그룹 우측에 틀 고정</value>
+  </data>
+  <data name="MenuBandLeftFix" xml:space="preserve">
+    <value>그룹 좌측에 열 고정</value>
+  </data>
+  <data name="MenuBandRightFix" xml:space="preserve">
+    <value>그룹 우측에 열 고정</value>
+  </data>
+  <data name="MenuBandsUnFix" xml:space="preserve">
+    <value>모든 열 그룹 고정 해제</value>
+  </data>
+  <data name="MenuBandUnFix" xml:space="preserve">
+    <value>선택 열 그룹 고정 해제</value>
+  </data>
+  <data name="MenuColumnAverageSummaryTypeDescription" xml:space="preserve">
+    <value>평균합계 유형설명</value>
+  </data>
+  <data name="MenuColumnBestFit" xml:space="preserve">
+    <value>컬럼길이 자동조정</value>
+  </data>
+  <data name="MenuColumnBestFitAllColumns" xml:space="preserve">
+    <value>컬럼길이 자동조정 (전체)</value>
+  </data>
+  <data name="MenuColumnClearFilter" xml:space="preserve">
+    <value>필터 해제</value>
+  </data>
+  <data name="MenuColumnFrameLeftFix" xml:space="preserve">
+    <value>좌측에 틀 고정</value>
+  </data>
+  <data name="MenuColumnFrameRightFix" xml:space="preserve">
+    <value>우측에 틀 고정</value>
+  </data>
+  <data name="MenuColumnLeftFix" xml:space="preserve">
+    <value>좌측에 열 고정</value>
+  </data>
+  <data name="MenuColumnRightFix" xml:space="preserve">
+    <value>우측에 열 고정</value>
+  </data>
+  <data name="MenuColumnsUnFix" xml:space="preserve">
+    <value>모든 열 고정 해제</value>
+  </data>
+  <data name="MenuColumnUnFix" xml:space="preserve">
+    <value>선택 열 고정 해제</value>
+  </data>
+  <data name="MenuCopyCell" xml:space="preserve">
+    <value>셀값 복사</value>
+  </data>
+  <data name="MenuExportExcel" xml:space="preserve">
+    <value>엑셀 내보내기</value>
+  </data>
+  <data name="MenuColumnAutoFilterRowHide" xml:space="preserve">
+    <value>자동 필터행 숨기기</value>
+  </data>
+  <data name="MenuColumnAutoFilterRowShow" xml:space="preserve">
+    <value>자동 필터행 보이기</value>
+  </data>
+  <data name="MenuColumnClearSorting" xml:space="preserve">
+    <value>정렬 해제</value>
+  </data>
+  <data name="MenuColumnColumnCustomization" xml:space="preserve">
+    <value>컬럼구성 (사용자정의)</value>
+  </data>
+  <data name="MenuColumnCountSummaryTypeDescription" xml:space="preserve">
+    <value>개수합계 유형설명</value>
+  </data>
+  <data name="MenuColumnExpressionEditor" xml:space="preserve">
+    <value>표현식 작성기</value>
+  </data>
+  <data name="MenuColumnFilter" xml:space="preserve">
+    <value>필터</value>
+  </data>
+  <data name="MenuColumnFilterEditor" xml:space="preserve">
+    <value>필터 작성기</value>
+  </data>
+  <data name="MenuColumnFindFilterHide" xml:space="preserve">
+    <value>검색필터 숨기기</value>
+  </data>
+  <data name="MenuColumnFindFilterShow" xml:space="preserve">
+    <value>검색필터 보이기</value>
+  </data>
+  <data name="MenuColumnGroup" xml:space="preserve">
+    <value>선택한 컬럼만 그룹화</value>
+  </data>
+  <data name="MenuColumnGroupBox" xml:space="preserve">
+    <value>그룹박스</value>
+  </data>
+  <data name="MenuColumnGroupIntervalDay" xml:space="preserve">
+    <value>그룹 간격 (일)</value>
+  </data>
+  <data name="MenuColumnGroupIntervalMenu" xml:space="preserve">
+    <value>그룹 간격 (메뉴)</value>
+  </data>
+  <data name="MenuColumnGroupIntervalMonth" xml:space="preserve">
+    <value>그룹 간격 (월)</value>
+  </data>
+  <data name="MenuColumnGroupIntervalNone" xml:space="preserve">
+    <value>그룹 간격 (없음)</value>
+  </data>
+  <data name="MenuColumnGroupIntervalSmart" xml:space="preserve">
+    <value>그룹 간격 (스마트)</value>
+  </data>
+  <data name="MenuColumnGroupIntervalYear" xml:space="preserve">
+    <value>그룹 간격 (년)</value>
+  </data>
+  <data name="MenuColumnGroupSummaryEditor" xml:space="preserve">
+    <value>그룹합계 작성기</value>
+  </data>
+  <data name="MenuColumnGroupSummarySortFormat" xml:space="preserve">
+    <value>그룹합계 정렬형식</value>
+  </data>
+  <data name="MenuColumnMaxSummaryTypeDescription" xml:space="preserve">
+    <value>최대합계 유형설명</value>
+  </data>
+  <data name="MenuColumnMinSummaryTypeDescription" xml:space="preserve">
+    <value>최소합계 유형설명</value>
+  </data>
+  <data name="MenuColumnRemoveColumn" xml:space="preserve">
+    <value>컬럼 숨기기</value>
+  </data>
+  <data name="MenuColumnResetGroupSummarySort" xml:space="preserve">
+    <value>그룹합계 정렬해제</value>
+  </data>
+  <data name="MenuColumnShowColumn" xml:space="preserve">
+    <value>컬럼 보이기</value>
+  </data>
+  <data name="MenuColumnSortAscending" xml:space="preserve">
+    <value>정렬 (오름차순)</value>
+  </data>
+  <data name="MenuColumnSortDescending" xml:space="preserve">
+    <value>정렬 (내림차순)</value>
+  </data>
+  <data name="MenuColumnSortGroupBySummaryMenu" xml:space="preserve">
+    <value>정렬 (그룹합계)</value>
+  </data>
+  <data name="MenuColumnSumSummaryTypeDescription" xml:space="preserve">
+    <value>부분합계 유형설명</value>
+  </data>
+  <data name="MenuColumnUnGroup" xml:space="preserve">
+    <value>그룹해제</value>
+  </data>
+  <data name="MenuFooterAverage" xml:space="preserve">
+    <value>Footer 평균</value>
+  </data>
+  <data name="MenuFooterAverageFormat" xml:space="preserve">
+    <value>Footer 평균형식</value>
+  </data>
+  <data name="MenuFooterCount" xml:space="preserve">
+    <value>Footer 건수</value>
+  </data>
+  <data name="MenuFooterCountFormat" xml:space="preserve">
+    <value>Footer 건수형식</value>
+  </data>
+  <data name="MenuFooterCountGroupFormat" xml:space="preserve">
+    <value>Footer 그룹형식</value>
+  </data>
+  <data name="MenuFooterCustomFormat" xml:space="preserve">
+    <value>Footer 사용자 정의 형식</value>
+  </data>
+  <data name="MenuFooterMax" xml:space="preserve">
+    <value>Footer 최대값</value>
+  </data>
+  <data name="MenuFooterMaxFormat" xml:space="preserve">
+    <value>Footer 최대값 형식</value>
+  </data>
+  <data name="MenuFooterMin" xml:space="preserve">
+    <value>Footer 최소값</value>
+  </data>
+  <data name="MenuFooterMinFormat" xml:space="preserve">
+    <value>Footer 최소값 형식</value>
+  </data>
+  <data name="MenuFooterNone" xml:space="preserve">
+    <value>Footer 없음</value>
+  </data>
+  <data name="MenuFooterSum" xml:space="preserve">
+    <value>Footer 합계</value>
+  </data>
+  <data name="MenuFooterSumFormat" xml:space="preserve">
+    <value>Footer 합계형식</value>
+  </data>
+  <data name="MenuGroupPanelClearGrouping" xml:space="preserve">
+    <value>그룹패널 정리</value>
+  </data>
+  <data name="MenuGroupPanelFullCollapse" xml:space="preserve">
+    <value>그룹패널 모두 접기</value>
+  </data>
+  <data name="MenuGroupPanelFullExpand" xml:space="preserve">
+    <value>그룹패널 모두 펼치기</value>
+  </data>
+  <data name="MenuGroupPanelHide" xml:space="preserve">
+    <value>그룹패널 숨기기</value>
+  </data>
+  <data name="MenuGroupPanelShow" xml:space="preserve">
+    <value>그룹패널 보이기</value>
+  </data>
+  <data name="MenuSaveLayout" xml:space="preserve">
+    <value>그리드 레이아웃 정보 저장</value>
+  </data>
+  <data name="MenuDeleteLayout" xml:space="preserve">
+    <value>그리드 레이아웃 정보 삭제</value>
+  </data>
+  <data name="MenuSelectedRowExport" xml:space="preserve">
+    <value>선택행 엑셀 저장</value>
+  </data>
+</root>

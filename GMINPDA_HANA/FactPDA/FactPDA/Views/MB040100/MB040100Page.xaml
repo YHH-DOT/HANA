@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               x:Class="FactPDA.Views.MB040100Page"
+               Title="가동비가동">
+
+    <ContentPage.Content>
+        <StackLayout x:Name="layout">
+            <StackLayout Orientation="Horizontal" HorizontalOptions="Start" VerticalOptions="Center">
+                <fact:LabelEx Value="관리번호:" CellType="MiddleTitle"></fact:LabelEx>
+                <Label x:Name="lblSTUS_NO" Text="" Margin="10,0,10,0" ></Label>
+            </StackLayout>
+            <!-- 검색조건 -->
+            <StackLayout>
+                <ScrollView Padding="0,0,0,10">
+
+
+                    <Grid VerticalOptions="FillAndExpand"  >
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="0.5*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="0.5*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+
+                        <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="설비" CellType="GridCaptionEp"></fact:LabelEx>
+                        <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" BackgroundColor="#effbe8">
+                            <Picker x:Name="picEQUI_CD" ItemsSource="{Binding CODEHELP_EQUI_CD_Items}" SelectedItem="{Binding Selected_EQUI_CD, Mode=TwoWay}" >
+                                <Picker.ItemDisplayBinding>
+                                    <Binding Path="EQUI_NM"/>
+                                </Picker.ItemDisplayBinding>
+                            </Picker>
+                        </Frame>                        
+                        <fact:LabelEx Grid.Row="1" Grid.Column="0" Value="처리일시" CellType="GridCaptionEp"></fact:LabelEx>
+                        <Frame Grid.Row="1" Grid.Column="1"  BackgroundColor="#effbe8">                            
+                            <StackLayout Orientation="Horizontal" HorizontalOptions="Center">
+                                <DatePicker x:Name="dteWORK_DT_DATE" Format="yyyy-MM-dd">
+                                </DatePicker>
+                                <TimePicker x:Name="tmeWORK_DT_TIME" Format="HH:mm">
+                                </TimePicker>
+                                <Button Text="현재일시" Clicked="btnDateNow_Clicked"></Button>
+                            </StackLayout>
+                        </Frame>                        
+                        <fact:LabelEx Grid.Row="1" Grid.Column="2" Value="작업조" CellType="GridCaptionEp"></fact:LabelEx>                        
+                        <Frame Grid.Row="1" Grid.Column="3"  BackgroundColor="#effbe8">
+                            <StackLayout Orientation="Horizontal" HorizontalOptions="Center">
+                                <fact:RadioButtonEx x:Name="rdoSHIFT_CLS_1" Text=" 주간" StyleId = "10" Toggled="OnRadioButtonToggled" Margin="0,0,20,0"></fact:RadioButtonEx>
+                                <fact:RadioButtonEx x:Name="rdoSHIFT_CLS_2" Text=" 야간" StyleId = "20" Toggled="OnRadioButtonToggled"></fact:RadioButtonEx>
+                            </StackLayout>
+                        </Frame>                        
+
+                        <fact:LabelEx Grid.Row="2" Grid.Column="0" Value="현재 상태" CellType="GridCaptionEp"></fact:LabelEx>
+                        <Frame Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="3">
+                            <StackLayout Orientation="Horizontal" HorizontalOptions="Center" BackgroundColor="Transparent" VerticalOptions="CenterAndExpand">
+                                <fact:LabelEx x:Name="lblSTA_DT" Value="YYYY-MM-DD HH:MM" BackgroundColor="Transparent"></fact:LabelEx>
+                                <Label Text="~" Margin="10,0,10,0"></Label>
+                                <fact:LabelEx x:Name="lblEND_DT" Value="YYYY-MM-DD HH:MM"></fact:LabelEx>
+                                <Label x:Name="lblCHA_DT" Text="HH:MM:SS " Margin="10,0,10,0" ></Label>
+                                <Label x:Name="lblSTATUS" Text="대기중 " Margin="10,0,10,0" ></Label>
+                            </StackLayout>
+                        </Frame>
+                        
+
+                        <fact:LabelEx Grid.Row="3" Grid.Column="0" Value="비가동사유" CellType="GridCaptionEp"></fact:LabelEx>
+                        <Frame Grid.Row="3" Grid.Column="1" BackgroundColor="#effbe8">
+                            <Picker x:Name="picNRUN_COD" ItemsSource="{Binding CODEHELP_NRUN_COD_Items}"  SelectedItem="{Binding Selected_NRUN_COD, Mode=TwoWay}" >
+                                <Picker.ItemDisplayBinding>
+                                    <Binding Path="NM"/>
+                                </Picker.ItemDisplayBinding>
+                            </Picker>
+                        </Frame>
+                        
+                        <fact:LabelEx Grid.Row="3" Grid.Column="2" Value="비가동원인" CellType="GridCaptionEp"></fact:LabelEx>
+                        <Frame Grid.Row="3" Grid.Column="3" BackgroundColor="#effbe8">
+                            <Picker x:Name="picNRUN_CAU_COD" ItemsSource="{Binding CODEHELP_NRUN_CAU_COD_Items}"  SelectedItem="{Binding Selected_NRUN_CAU_COD, Mode=TwoWay}" >
+                                <Picker.ItemDisplayBinding>
+                                    <Binding Path="NM"/>
+                                </Picker.ItemDisplayBinding>
+                            </Picker>
+                        </Frame>                        
+
+                        <fact:LabelEx Grid.Row="4" Grid.Column="0" Value="비가동비고" CellType="GridCaptionEp"></fact:LabelEx>
+                        <Frame Grid.Row="4" Grid.Column="1">
+                            <Entry x:Name="txtNRUN_REMK"  BackgroundColor="#effbe8" />
+                        </Frame>
+                        <fact:LabelEx Grid.Row="4" Grid.Column="2" Value="비고" CellType="GridCaptionEp"></fact:LabelEx>
+                        <Frame Grid.Row="4" Grid.Column="3">
+                            <Entry x:Name="txtREMK"  BackgroundColor="#effbe8" />
+                        </Frame>
+
+                        <Image Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="4" x:Name="imgMain"  Source="step_yellow_b.png" HorizontalOptions="CenterAndExpand" VerticalOptions="CenterAndExpand"  Margin="0,20,0,0"  />
+                    </Grid>
+                </ScrollView>
+            </StackLayout>
+
+
+            <!-- 버튼처리영역 -->
+            <Grid ColumnSpacing="6" VerticalOptions="EndAndExpand" BackgroundColor="#c1c1c1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="1" x:Name="btnWORK" Text="작업시작"   Clicked="btnWorkProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="2" x:Name="btnDOWN" Text="비가동시작" Clicked="btnDownProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="3" x:Name="btnWAIT" Text="대기전환"   Clicked="btnWaitProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="4" x:Name="btnMAIN" Text="메인메뉴"   Clicked="btnRtnProc_Clicked"  CellType="EndBtn"></fact:ButtonEx>
+            </Grid>
+        </StackLayout>
+    </ContentPage.Content>
+</fact:BasePage>
+

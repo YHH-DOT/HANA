@@ -1,0 +1,891 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F25BE980-B64B-4AF9-A5A7-14DB46C843DB}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GMINMES.View.PD</RootNamespace>
+    <AssemblyName>GMINMES.View.PD</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>7.1</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>7.1</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Dev\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <LangVersion>7.1</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="DevExpress.Charts.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Docs.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Images.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Export, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.SpellChecker.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Spreadsheet.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpo.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Wizard, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1.Reporting.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpellChecker.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpreadsheet.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataSet2.cs">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PD110150L20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110150L20.Designer.cs">
+      <DependentUpon>PD110150L20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210110T20.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD210110T20.Designer.cs">
+      <DependentUpon>PD210110T20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210250E20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210250E20.Designer.cs">
+      <DependentUpon>PD210250E20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110L20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110L20.Designer.cs">
+      <DependentUpon>PD310110L20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110R10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD310110R10.Designer.cs">
+      <DependentUpon>PD310110R10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310160E20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310160E20.Designer.cs">
+      <DependentUpon>PD310160E20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310160E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310160E10.Designer.cs">
+      <DependentUpon>PD310160E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310160L20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310160L20.Designer.cs">
+      <DependentUpon>PD310160L20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310160L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310160L10.Designer.cs">
+      <DependentUpon>PD310160L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210250L30.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210250L30.Designer.cs">
+      <DependentUpon>PD210250L30.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310150D10.cs">
+      <DependentUpon>PD310150D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PD310150D10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PD310150D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PD310150P20.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD310150P20.Designer.cs">
+      <DependentUpon>PD310150P20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD120140L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD120140L10.Designer.cs">
+      <DependentUpon>PD120140L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD120130L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD120130L10.Designer.cs">
+      <DependentUpon>PD120130L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD120120L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD120120L10.Designer.cs">
+      <DependentUpon>PD120120L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD120110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD120110L10.Designer.cs">
+      <DependentUpon>PD120110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110110E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110110E10.Designer.cs">
+      <DependentUpon>PD110110E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110110L10.Designer.cs">
+      <DependentUpon>PD110110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110110P10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110110P10.designer.cs">
+      <DependentUpon>PD110110P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210250E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210250E10.Designer.cs">
+      <DependentUpon>PD210250E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD450150L20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD450150L20.Designer.cs">
+      <DependentUpon>PD450150L20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD460110E10 .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD460110E10 .Designer.cs">
+      <DependentUpon>PD460110E10 .cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD460110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD460110L10.Designer.cs">
+      <DependentUpon>PD460110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD450120E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD450120E10.Designer.cs">
+      <DependentUpon>PD450120E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD450150L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD450150L10.Designer.cs">
+      <DependentUpon>PD450150L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110250E30.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110250E30.Designer.cs">
+      <DependentUpon>PD110250E30.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110250E20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110250E20.Designer.cs">
+      <DependentUpon>PD110250E20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110250E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110250E10.Designer.cs">
+      <DependentUpon>PD110250E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110250L20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110250L20.Designer.cs">
+      <DependentUpon>PD110250L20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110250L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110250L10.Designer.cs">
+      <DependentUpon>PD110250L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD130120E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130120E10.Designer.cs">
+      <DependentUpon>PD130120E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD130120L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130120L10.Designer.cs">
+      <DependentUpon>PD130120L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD130112E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130112E10.Designer.cs">
+      <DependentUpon>PD130112E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD130112L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130112L10.Designer.cs">
+      <DependentUpon>PD130112L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD130111E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130111E10.Designer.cs">
+      <DependentUpon>PD130111E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD130111L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130111L10.Designer.cs">
+      <DependentUpon>PD130111L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210110E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210110E10.Designer.cs">
+      <DependentUpon>PD210110E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210110L10.Designer.cs">
+      <DependentUpon>PD210110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210110T10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD210110T10.Designer.cs">
+      <DependentUpon>PD210110T10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210150L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210150L10.Designer.cs">
+      <DependentUpon>PD210150L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210210E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210210E10.Designer.cs">
+      <DependentUpon>PD210210E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210210L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210210L10.Designer.cs">
+      <DependentUpon>PD210210L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210210P30.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210210P30.Designer.cs">
+      <DependentUpon>PD210210P30.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210250L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210250L10.Designer.cs">
+      <DependentUpon>PD210250L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110E10.Designer.cs">
+      <DependentUpon>PD310110E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110E20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110E20.Designer.cs">
+      <DependentUpon>PD310110E20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD130110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130110L10.Designer.cs">
+      <DependentUpon>PD130110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110L10.Designer.cs">
+      <DependentUpon>PD310110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110P10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110P10.Designer.cs">
+      <DependentUpon>PD310110P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110P20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110P20.Designer.cs">
+      <DependentUpon>PD310110P20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110P40.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110P40.Designer.cs">
+      <DependentUpon>PD310110P40.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110P30.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310110P30.Designer.cs">
+      <DependentUpon>PD310110P30.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210250L20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD210250L20.Designer.cs">
+      <DependentUpon>PD210250L20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310110T10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD310110T10.Designer.cs">
+      <DependentUpon>PD310110T10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310170L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310170L10.Designer.cs">
+      <DependentUpon>PD310170L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310150L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310150L10.Designer.cs">
+      <DependentUpon>PD310150L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310210E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310210E10.Designer.cs">
+      <DependentUpon>PD310210E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD410110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD410110L10.Designer.cs">
+      <DependentUpon>PD410110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD520110D10.cs">
+      <DependentUpon>PD520110D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PD520110D10.Designer.cs">
+      <DependentUpon>PD520110D10.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="PD520110P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD520110P10.designer.cs">
+      <DependentUpon>PD520110P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD710110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD710110L10.Designer.cs">
+      <DependentUpon>PD710110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD710110L20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD710110L20.Designer.cs">
+      <DependentUpon>PD710110L20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310310L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310310L10.Designer.cs">
+      <DependentUpon>PD310310L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD710320L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD710320L10.Designer.cs">
+      <DependentUpon>PD710320L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD710410L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD710410L10.designer.cs">
+      <DependentUpon>PD710410L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD710410T10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD710410T10.designer.cs">
+      <DependentUpon>PD710410T10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PDXPR10.cs">
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PDXPR10.Designer.cs">
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="PD110150L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110150L10.Designer.cs">
+      <DependentUpon>PD110150L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PD130110E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD130110E10.Designer.cs">
+      <DependentUpon>PD130110E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD110310L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD110310L10.Designer.cs">
+      <DependentUpon>PD110310L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD710310L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD710310L10.Designer.cs">
+      <DependentUpon>PD710310L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD910110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD910110L10.Designer.cs">
+      <DependentUpon>PD910110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD310180L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD310180L10.Designer.cs">
+      <DependentUpon>PD310180L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD450110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PD450110L10.Designer.cs">
+      <DependentUpon>PD450110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD210250P20.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD210250P20.designer.cs">
+      <DependentUpon>PD210250P20.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="PD110150L20.resx">
+      <DependentUpon>PD110150L20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210110T20.resx">
+      <DependentUpon>PD210110T20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210250E20.resx">
+      <DependentUpon>PD210250E20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110L20.resx">
+      <DependentUpon>PD310110L20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110R10.resx">
+      <DependentUpon>PD310110R10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310160E20.resx">
+      <DependentUpon>PD310160E20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310160E10.resx">
+      <DependentUpon>PD310160E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310160L20.resx">
+      <DependentUpon>PD310160L20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310160L10.resx">
+      <DependentUpon>PD310160L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210250L30.resx">
+      <DependentUpon>PD210250L30.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310150P20.resx">
+      <DependentUpon>PD310150P20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD120140L10.resx">
+      <DependentUpon>PD120140L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD120130L10.resx">
+      <DependentUpon>PD120130L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD120120L10.resx">
+      <DependentUpon>PD120120L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD120110L10.resx">
+      <DependentUpon>PD120110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110110E10.resx">
+      <DependentUpon>PD110110E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110110L10.resx">
+      <DependentUpon>PD110110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110110P10.resx">
+      <DependentUpon>PD110110P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210250E10.resx">
+      <DependentUpon>PD210250E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD450150L20.resx">
+      <DependentUpon>PD450150L20.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD460110E10 .resx">
+      <DependentUpon>PD460110E10 .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD460110L10.resx">
+      <DependentUpon>PD460110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD450120E10.resx">
+      <DependentUpon>PD450120E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD450150L10.resx">
+      <DependentUpon>PD450150L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110250E30.resx">
+      <DependentUpon>PD110250E30.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110250E20.resx">
+      <DependentUpon>PD110250E20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110250E10.resx">
+      <DependentUpon>PD110250E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110250L20.resx">
+      <DependentUpon>PD110250L20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110250L10.resx">
+      <DependentUpon>PD110250L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130120E10.resx">
+      <DependentUpon>PD130120E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130120L10.resx">
+      <DependentUpon>PD130120L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130112E10.resx">
+      <DependentUpon>PD130112E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130112L10.resx">
+      <DependentUpon>PD130112L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130111E10.resx">
+      <DependentUpon>PD130111E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130111L10.resx">
+      <DependentUpon>PD130111L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210110E10.resx">
+      <DependentUpon>PD210110E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210110L10.resx">
+      <DependentUpon>PD210110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210110T10.resx">
+      <DependentUpon>PD210110T10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210150L10.resx">
+      <DependentUpon>PD210150L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210210E10.resx">
+      <DependentUpon>PD210210E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210210L10.resx">
+      <DependentUpon>PD210210L10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210210P30.resx">
+      <DependentUpon>PD210210P30.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210250L10.resx">
+      <DependentUpon>PD210250L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110E10.resx">
+      <DependentUpon>PD310110E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110E20.resx">
+      <DependentUpon>PD310110E20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130110L10.resx">
+      <DependentUpon>PD130110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110L10.resx">
+      <DependentUpon>PD310110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110P10.resx">
+      <DependentUpon>PD310110P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110P20.resx">
+      <DependentUpon>PD310110P20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110P40.resx">
+      <DependentUpon>PD310110P40.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110P30.resx">
+      <DependentUpon>PD310110P30.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210250L20.resx">
+      <DependentUpon>PD210250L20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310110T10.resx">
+      <DependentUpon>PD310110T10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310170L10.resx">
+      <DependentUpon>PD310170L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310150L10.resx">
+      <DependentUpon>PD310150L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310210E10.resx">
+      <DependentUpon>PD310210E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD410110L10.resx">
+      <DependentUpon>PD410110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD520110P10.resx">
+      <DependentUpon>PD520110P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD710110L10.resx">
+      <DependentUpon>PD710110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD710110L20.resx">
+      <DependentUpon>PD710110L20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD130110E10.resx">
+      <DependentUpon>PD130110E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110310L10.resx">
+      <DependentUpon>PD110310L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD710310L10.resx">
+      <DependentUpon>PD710310L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD710320L10.resx">
+      <DependentUpon>PD710320L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD710410L10.resx">
+      <DependentUpon>PD710410L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD710410T10.resx">
+      <DependentUpon>PD710410T10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD910110L10.resx">
+      <DependentUpon>PD910110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310310L10.resx">
+      <DependentUpon>PD310310L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD310180L10.resx">
+      <DependentUpon>PD310180L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD110150L10.resx">
+      <DependentUpon>PD110150L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="PD450110L10.resx">
+      <DependentUpon>PD450110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD210250P20.resx">
+      <DependentUpon>PD210250P20.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GMINMES.CL\GMINMES.CL.csproj">
+      <Project>{6d4c5e25-88f4-46c3-a301-2f91ff579ac0}</Project>
+      <Name>GMINMES.CL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Models\GMINMES.Models.csproj">
+      <Project>{BE2CD573-4126-4799-9F3A-54F18764251F}</Project>
+      <Name>GMINMES.Models</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Util\GMINMES.Util.csproj">
+      <Project>{C909CFB9-8454-47E8-B2D2-8BD341D7F856}</Project>
+      <Name>GMINMES.Util</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.RM\GMINMES.View.RM.csproj">
+      <Project>{d26f289f-6401-4f92-afea-c32c29b51578}</Project>
+      <Name>GMINMES.View.RM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Common\GMINMES.Win.Comm.csproj">
+      <Project>{44303271-06B1-47CB-960F-0C17FA9C1A04}</Project>
+      <Name>GMINMES.Win.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Reports\GMINMES.Win.Reports.csproj">
+      <Project>{e74cc6bd-0737-46d6-bb6b-0799dc4af58e}</Project>
+      <Name>GMINMES.Win.Reports</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Utils\GMINMES.Win.Utils.csproj">
+      <Project>{777D6CA2-EAC4-40F2-9FDB-23B0A3BB76B0}</Project>
+      <Name>GMINMES.Win.Utils</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View\GMINMES.View.csproj">
+      <Project>{76A269C0-439C-4DD2-AB33-77267A95A587}</Project>
+      <Name>GMINMES.View</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DataSet2.xsc">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet2.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet2.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet2.xss">
+      <DependentUpon>DataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="PD310150D10.xsc">
+      <DependentUpon>PD310150D10.xsd</DependentUpon>
+    </None>
+    <None Include="PD310150D10.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PD310150D10.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PD310150D10.xss">
+      <DependentUpon>PD310150D10.xsd</DependentUpon>
+    </None>
+    <None Include="PD520110D10.xsc">
+      <DependentUpon>PD520110D10.xsd</DependentUpon>
+    </None>
+    <None Include="PD520110D10.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PD520110D10.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PD520110D10.xss">
+      <DependentUpon>PD520110D10.xsd</DependentUpon>
+    </None>
+    <None Include="PDXPR10.xsc">
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+    </None>
+    <None Include="PDXPR10.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PDXPR10.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PDXPR10.xss">
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

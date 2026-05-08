@@ -1,0 +1,7 @@
+﻿### View 에서 테이블 만들때 오류
+컬럼이 너무 많아서 그런듯 함.
+
+select * into LOG_ENERGY_iSmart from UV_LOG_ENERGY_iSmart
+
+Msg 1701, Level 16, State 1, Line 6
+최소 행 크기가 내부 오버헤드 118바이트를 포함하여 13590이(가) 되므로 테이블 'LOG_ENERGY_iSmart'을(를) 만들거나 변경하지 못했습니다. 이는 최대 허용 테이블 행 크기(8060바이트)를 초과합니다.

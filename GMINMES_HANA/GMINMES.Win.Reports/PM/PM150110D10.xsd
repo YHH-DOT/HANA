@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="PM150110D10" targetNamespace="http://tempuri.org/PM150110D10.xsd" xmlns:mstns="http://tempuri.org/PM150110D10.xsd" xmlns="http://tempuri.org/PM150110D10.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="PM150110D10" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="PM150110D10" msprop:Generator_UserDSName="PM150110D10">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="MST" msprop:Generator_TableClassName="MSTDataTable" msprop:Generator_TableVarName="tableMST" msprop:Generator_RowChangedName="MSTRowChanged" msprop:Generator_TablePropName="MST" msprop:Generator_RowDeletingName="MSTRowDeleting" msprop:Generator_RowChangingName="MSTRowChanging" msprop:Generator_RowEvHandlerName="MSTRowChangeEventHandler" msprop:Generator_RowDeletedName="MSTRowDeleted" msprop:Generator_RowClassName="MSTRow" msprop:Generator_UserTableName="MST" msprop:Generator_RowEvArgName="MSTRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PDIR_DT" msprop:Generator_ColumnVarNameInTable="columnPDIR_DT" msprop:Generator_ColumnPropNameInRow="PDIR_DT" msprop:Generator_ColumnPropNameInTable="PDIR_DTColumn" msprop:Generator_UserColumnName="PDIR_DT" type="xs:string" minOccurs="0" />
+              <xs:element name="PDIR_EMP_NM" msprop:Generator_ColumnVarNameInTable="columnPDIR_EMP_NM" msprop:Generator_ColumnPropNameInRow="PDIR_EMP_NM" msprop:Generator_ColumnPropNameInTable="PDIR_EMP_NMColumn" msprop:Generator_UserColumnName="PDIR_EMP_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="ITEM_NM" msprop:Generator_ColumnVarNameInTable="columnITEM_NM" msprop:Generator_ColumnPropNameInRow="ITEM_NM" msprop:Generator_ColumnPropNameInTable="ITEM_NMColumn" msprop:Generator_UserColumnName="ITEM_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="PDIR_QTY" msprop:Generator_ColumnVarNameInTable="columnPDIR_QTY" msprop:Generator_ColumnPropNameInRow="PDIR_QTY" msprop:Generator_ColumnPropNameInTable="PDIR_QTYColumn" msprop:Generator_UserColumnName="PDIR_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="PDIR_CLS_NM" msprop:Generator_ColumnVarNameInTable="columnPDIR_CLS_NM" msprop:Generator_ColumnPropNameInRow="PDIR_CLS_NM" msprop:Generator_ColumnPropNameInTable="PDIR_CLS_NMColumn" msprop:Generator_UserColumnName="PDIR_CLS_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="PD_STDT" msprop:Generator_ColumnVarNameInTable="columnPD_STDT" msprop:Generator_ColumnPropNameInRow="PD_STDT" msprop:Generator_ColumnPropNameInTable="PD_STDTColumn" msprop:Generator_UserColumnName="PD_STDT" type="xs:string" minOccurs="0" />
+              <xs:element name="PD_ENDT" msprop:Generator_ColumnVarNameInTable="columnPD_ENDT" msprop:Generator_ColumnPropNameInRow="PD_ENDT" msprop:Generator_ColumnPropNameInTable="PD_ENDTColumn" msprop:Generator_UserColumnName="PD_ENDT" type="xs:string" minOccurs="0" />
+              <xs:element name="PDIR_ORG_NM" msprop:Generator_ColumnVarNameInTable="columnPDIR_ORG_NM" msprop:Generator_ColumnPropNameInRow="PDIR_ORG_NM" msprop:Generator_ColumnPropNameInTable="PDIR_ORG_NMColumn" msprop:Generator_UserColumnName="PDIR_ORG_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="ITEM_CD" msprop:Generator_ColumnVarNameInTable="columnITEM_CD" msprop:Generator_ColumnPropNameInRow="ITEM_CD" msprop:Generator_ColumnPropNameInTable="ITEM_CDColumn" msprop:Generator_UserColumnName="ITEM_CD" type="xs:string" minOccurs="0" />
+              <xs:element name="PDIR_NO" msprop:Generator_ColumnVarNameInTable="columnPDIR_NO" msprop:Generator_ColumnPropNameInRow="PDIR_NO" msprop:Generator_ColumnPropNameInTable="PDIR_NOColumn" msprop:Generator_UserColumnName="PDIR_NO" type="xs:string" minOccurs="0" />
+              <xs:element name="BARCODE" msprop:Generator_ColumnVarNameInTable="columnBARCODE" msprop:Generator_ColumnPropNameInRow="BARCODE" msprop:Generator_ColumnPropNameInTable="BARCODEColumn" msprop:Generator_UserColumnName="BARCODE" type="xs:string" minOccurs="0" />
+              <xs:element name="ITEM_SIZE" msprop:Generator_ColumnVarNameInTable="columnITEM_SIZE" msprop:Generator_ColumnPropNameInRow="ITEM_SIZE" msprop:Generator_ColumnPropNameInTable="ITEM_SIZEColumn" msprop:Generator_UserColumnName="ITEM_SIZE" type="xs:string" minOccurs="0" />
+              <xs:element name="REMK" msprop:Generator_ColumnVarNameInTable="columnREMK" msprop:Generator_ColumnPropNameInRow="REMK" msprop:Generator_ColumnPropNameInTable="REMKColumn" msprop:Generator_UserColumnName="REMK" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="BOM" msprop:Generator_TableClassName="BOMDataTable" msprop:Generator_TableVarName="tableBOM" msprop:Generator_RowChangedName="BOMRowChanged" msprop:Generator_TablePropName="BOM" msprop:Generator_RowDeletingName="BOMRowDeleting" msprop:Generator_RowChangingName="BOMRowChanging" msprop:Generator_RowEvHandlerName="BOMRowChangeEventHandler" msprop:Generator_RowDeletedName="BOMRowDeleted" msprop:Generator_RowClassName="BOMRow" msprop:Generator_UserTableName="BOM" msprop:Generator_RowEvArgName="BOMRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ITEM_SIZE" msprop:Generator_ColumnVarNameInTable="columnITEM_SIZE" msprop:Generator_ColumnPropNameInRow="ITEM_SIZE" msprop:Generator_ColumnPropNameInTable="ITEM_SIZEColumn" msprop:Generator_UserColumnName="ITEM_SIZE" type="xs:string" minOccurs="0" />
+              <xs:element name="WORK_CLS_NM" msprop:Generator_ColumnVarNameInTable="columnWORK_CLS_NM" msprop:Generator_ColumnPropNameInRow="WORK_CLS_NM" msprop:Generator_ColumnPropNameInTable="WORK_CLS_NMColumn" msprop:Generator_UserColumnName="WORK_CLS_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="PROV_CLS_NM" msprop:Generator_ColumnVarNameInTable="columnPROV_CLS_NM" msprop:Generator_ColumnPropNameInRow="PROV_CLS_NM" msprop:Generator_ColumnPropNameInTable="PROV_CLS_NMColumn" msprop:Generator_UserColumnName="PROV_CLS_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="OUT_PROC_CD_NM" msprop:Generator_ColumnVarNameInTable="columnOUT_PROC_CD_NM" msprop:Generator_ColumnPropNameInRow="OUT_PROC_CD_NM" msprop:Generator_ColumnPropNameInTable="OUT_PROC_CD_NMColumn" msprop:Generator_UserColumnName="OUT_PROC_CD_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="OUT_VEND_NM" msprop:Generator_ColumnVarNameInTable="columnOUT_VEND_NM" msprop:Generator_ColumnPropNameInRow="OUT_VEND_NM" msprop:Generator_ColumnPropNameInTable="OUT_VEND_NMColumn" msprop:Generator_UserColumnName="OUT_VEND_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="REQ_QTY" msprop:Generator_ColumnVarNameInTable="columnREQ_QTY" msprop:Generator_ColumnPropNameInRow="REQ_QTY" msprop:Generator_ColumnPropNameInTable="REQ_QTYColumn" msprop:Generator_UserColumnName="REQ_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="PQTY" msprop:Generator_ColumnVarNameInTable="columnPQTY" msprop:Generator_ColumnPropNameInRow="PQTY" msprop:Generator_ColumnPropNameInTable="PQTYColumn" msprop:Generator_UserColumnName="PQTY" type="xs:string" minOccurs="0" />
+              <xs:element name="PDIR_QTY" msprop:Generator_ColumnVarNameInTable="columnPDIR_QTY" msprop:Generator_ColumnPropNameInRow="PDIR_QTY" msprop:Generator_ColumnPropNameInTable="PDIR_QTYColumn" msprop:Generator_UserColumnName="PDIR_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="JJQTY" msprop:Generator_ColumnVarNameInTable="columnJJQTY" msprop:Generator_ColumnPropNameInRow="JJQTY" msprop:Generator_ColumnPropNameInTable="JJQTYColumn" msprop:Generator_UserColumnName="JJQTY" type="xs:string" minOccurs="0" />
+              <xs:element name="ITEM_CD" msprop:Generator_ColumnVarNameInTable="columnITEM_CD" msprop:Generator_ColumnPropNameInRow="ITEM_CD" msprop:Generator_ColumnPropNameInTable="ITEM_CDColumn" msprop:Generator_UserColumnName="ITEM_CD" type="xs:string" minOccurs="0" />
+              <xs:element name="ITEM_NM" msprop:Generator_ColumnVarNameInTable="columnITEM_NM" msprop:Generator_ColumnPropNameInRow="ITEM_NM" msprop:Generator_ColumnPropNameInTable="ITEM_NMColumn" msprop:Generator_UserColumnName="ITEM_NM" type="xs:string" minOccurs="0" />
+              <xs:element name="R_ITEM_CD" msprop:Generator_ColumnVarNameInTable="columnR_ITEM_CD" msprop:Generator_ColumnPropNameInRow="R_ITEM_CD" msprop:Generator_ColumnPropNameInTable="R_ITEM_CDColumn" msprop:Generator_UserColumnName="R_ITEM_CD" type="xs:string" minOccurs="0" />
+              <xs:element name="LOCA_NO" msprop:Generator_ColumnVarNameInTable="columnLOCA_NO" msprop:Generator_ColumnPropNameInRow="LOCA_NO" msprop:Generator_ColumnPropNameInTable="LOCA_NOColumn" msprop:Generator_UserColumnName="LOCA_NO" type="xs:string" minOccurs="0" />
+              <xs:element name="IJQTY" msprop:Generator_ColumnVarNameInTable="columnIJQTY" msprop:Generator_ColumnPropNameInRow="IJQTY" msprop:Generator_ColumnPropNameInTable="IJQTYColumn" msprop:Generator_UserColumnName="IJQTY" type="xs:string" minOccurs="0" />
+              <xs:element name="OJQTY" msprop:Generator_ColumnVarNameInTable="columnOJQTY" msprop:Generator_ColumnPropNameInRow="OJQTY" msprop:Generator_ColumnPropNameInTable="OJQTYColumn" msprop:Generator_UserColumnName="OJQTY" type="xs:string" minOccurs="0" />
+              <xs:element name="TREQ_QTY" msprop:Generator_ColumnVarNameInTable="columnTREQ_QTY" msprop:Generator_ColumnPropNameInRow="TREQ_QTY" msprop:Generator_ColumnPropNameInTable="TREQ_QTYColumn" msprop:Generator_UserColumnName="TREQ_QTY" type="xs:string" minOccurs="0" />
+              <xs:element name="PART_CD" msprop:Generator_ColumnVarNameInTable="columnPART_CD" msprop:Generator_ColumnPropNameInRow="PART_CD" msprop:Generator_ColumnPropNameInTable="PART_CDColumn" msprop:Generator_UserColumnName="PART_CD" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo>
+      <msdata:Relationship name="MST_BOM" msdata:parent="MST" msdata:child="BOM" msdata:parentkey="ITEM_CD" msdata:childkey="R_ITEM_CD" msprop:Generator_UserChildTable="BOM" msprop:Generator_ChildPropName="GetBOMRows" msprop:Generator_UserRelationName="MST_BOM" msprop:Generator_RelationVarName="relationMST_BOM" msprop:Generator_UserParentTable="MST" msprop:Generator_ParentPropName="MSTRow" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>

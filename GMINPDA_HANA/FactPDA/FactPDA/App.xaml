@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:convert="clr-namespace:FactPDA.Views;assembly=FactPDA"
+             x:Class="FactPDA.App">   
+    <Application.Resources>     
+        <!--
+        StaticResource DefaultFontSize
+        DynamicResource DefaultFontSize
+        -->
+        <!-- 전역변수설정 -->
+        <ResourceDictionary>
+            <Color x:Key="Primary">#000066</Color>
+            <Color x:Key="PrimaryDark">#000066</Color>
+            <Color x:Key="Accent">#96d1ff</Color>
+            <Color x:Key="LightBackgroundColor">#FAFAFA</Color>
+            <Color x:Key="DarkBackgroundColor">#C0C0C0</Color>
+            <Color x:Key="MediumGrayTextColor">#4d4d4d</Color>
+            <Color x:Key="LightTextColor">#999999</Color>
+            <Color x:Key="ColorWhite">#ffffff</Color>
+            <Color x:Key="ColorBlack">#000000</Color>
+            <Color x:Key="EndBtnColor">#000066</Color>
+            <Color x:Key="EndBtnColorWhite">#ffffff</Color>
+
+            <Color x:Key="EndBtn_ShColor">#f0f250</Color>
+            <Color x:Key="EndBtn_ShColorWhite">#000000</Color>
+
+            <x:Double x:Key="DefaultFontSize">20</x:Double>
+            <x:Double x:Key="GroupCaptionLabelFontSize">22</x:Double>
+
+            <!-- 라벨 정의 -->
+            <Style TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{DynamicResource White}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />
+            </Style>
+
+            <!-- 에디터 정의 -->
+            <Style TargetType="Editor">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{DynamicResource White}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+            </Style>
+
+            <!-- 입력박스 정의 -->
+            <Style TargetType="Entry">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{DynamicResource White}" />
+            </Style>
+
+            <Style TargetType="Switch">
+                <Setter Property="Margin" Value="0,0,0,0" />
+                <Setter Property="BackgroundColor" Value="{DynamicResource White}" />
+            </Style>
+
+            <Style TargetType="Frame">
+                <Setter Property="Padding" Value="0,0,0,0" />
+                <Setter Property="BackgroundColor" Value="{DynamicResource White}" />
+            </Style>
+
+            <Style TargetType="Button">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="Margin" Value="0,0,0,0" />                
+            </Style>
+
+            <Style TargetType="Picker">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+            </Style>
+
+            <Style TargetType="TimePicker">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+            </Style>
+
+            <Style TargetType="DatePicker">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+            </Style>
+
+            <Style TargetType="convert:RadioButtonEx">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+            </Style>
+
+            <Style TargetType="NavigationPage">
+                <Setter Property="BarBackgroundColor" Value="{StaticResource Primary}" />
+                <Setter Property="BarTextColor" Value="White" />
+            </Style>
+
+            <Style TargetType="StackLayout">
+                <Setter Property="Spacing" Value="0" />
+                <Setter Property="Padding" Value="0" />
+            </Style>
+
+            <!--Grid 전체정의 -->
+            <Color x:Key="GridHeaderColor">#000066</Color>
+            <x:Double x:Key="GridBorderThickness">1.0</x:Double>
+            <Color x:Key="GridBorderColor">#ffffff</Color>
+            <Style TargetType="Grid">
+                <Setter Property="Padding" Value="1" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridBorderColor}" />
+                <Setter Property="ColumnSpacing" Value="1" />
+                <Setter Property="RowSpacing" Value="1" />
+            </Style>
+
+            <!--GridCaption-->
+            <Color x:Key="GridCaptionBackColor">#e5f3ff</Color>
+            <Style x:Key="GridCaptionLabel"  TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridCaptionBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />
+            </Style>
+            <Style x:Key="GridCaptionFrame"  TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource GridCaptionBackColor}" />
+                <Setter Property="HeightRequest" Value="40" />
+            </Style>
+
+            <!--GridCaption End Padding 10-->
+            <Color x:Key="GridCaptionEpBackColor">#e5f3ff</Color>
+            <Style x:Key="GridCaptionEpLabel"  TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridCaptionEpBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="End" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />                
+            </Style>
+            <Style x:Key="GridCaptionEpFrame"  TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource GridCaptionEpBackColor}" />
+                <Setter Property="HeightRequest" Value="40" />
+                <Setter Property="Padding" Value="0,0,40,0" />
+            </Style>
+
+            <!-- nomal_title -->
+            <Color x:Key="GridCaptionNTBackColor">#000066</Color>
+            <Style x:Key="GridCaptionNTLabel"  TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridCaptionNTBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="Start" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />
+            </Style>
+            <Style x:Key="GridCaptionNTFrame"  TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource GridCaptionNTBackColor}" />
+                <Setter Property="HeightRequest" Value="40" />
+            </Style>
+
+            <!--GridData-->
+            <Color x:Key="GridDataBackColor">#ffffff</Color>
+            <Style x:Key="GridDataLabel"  TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridDataBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />                
+            </Style>
+            <Style x:Key="GridDataEntry"  TargetType="Entry">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridDataBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />                
+            </Style>
+            <Style x:Key="GridDataFrame"  TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource GridDataBackColor}" />
+                <Setter Property="HeightRequest" Value="40" />
+            </Style>
+
+            <!--GridDataMg-->
+            <Color x:Key="GridDataMgBackColor">#ffffff</Color>
+            <Style x:Key="GridDataMgLabel"  TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridDataMgBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />
+                <Setter Property="Margin" Value="150,0,0,0" />
+            </Style>
+            <Style x:Key="GridDataMgEntry"  TargetType="Entry">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GridDataMgBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource ColorBlack}" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />
+            </Style>
+            <Style x:Key="GridDataMgFrame"  TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource GridDataMgBackColor}" />
+                <Setter Property="HeightRequest" Value="40" />
+            </Style>
+
+            <!--GroupCaption-->
+            <Color x:Key="GroupCaptionBackColor">#686868</Color>
+            <Style x:Key="GroupCaptionLabel"  TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource GroupCaptionLabelFontSize}" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="BackgroundColor" Value="{StaticResource GroupCaptionBackColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource White}" />
+                <Setter Property="HorizontalTextAlignment" Value="Start" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />
+            </Style>
+            <Style x:Key="GroupCaptionFrame"  TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource GroupCaptionBackColor}" />
+                <Setter Property="Padding" Value="10, 2, 10, 2" />
+                <Setter Property="OutlineColor" Value="Red" />                
+            </Style>
+
+            <Color x:Key="MiddleTitleBackColor">#ffffff</Color>
+            <Style x:Key="MiddleTitleLabel"  TargetType="Label">
+                <Setter Property="FontSize" Value="{DynamicResource DefaultFontSize}" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="BackgroundColor" Value="{StaticResource MiddleTitleBackColor}" />
+                <Setter Property="TextColor" Value="#0054a6" />
+                <Setter Property="HorizontalTextAlignment" Value="Start" />
+                <Setter Property="VerticalTextAlignment" Value="Center" />
+                <Setter Property="VerticalOptions" Value="Fill" />
+                <Setter Property="HeightRequest" Value="50" />
+            </Style>
+            <Style x:Key="MiddleTitleFrame"  TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource MiddleTitleBackColor}" />                
+                <Setter Property="OutlineColor" Value="Transparent" />
+            </Style>
+            
+            <!-- Button -->
+            <Style x:Key="EndBtnButton"  TargetType="Button">                
+                <Setter Property="BackgroundColor" Value="{StaticResource EndBtnColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource EndBtnColorWhite}" />                
+            </Style>
+
+            <!-- 자료조회 버튼 -->
+            <Style x:Key="EndBtn_ShButton"  TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource EndBtn_ShColor}" />
+                <Setter Property="TextColor" Value="{DynamicResource EndBtn_ShColorWhite}" />
+            </Style>
+
+            <!-- 선택된 Row 정의 -->
+            <Color x:Key="ListViewSelectedItemGridOutColor">#ed145b</Color>
+
+            <convert:SelectBoolToColorConverterEx x:Key="SelectBoolToColorConverter"/>
+            <convert:StatusBoolToColorConverterEx x:Key="StatusBoolToColorConverter"/>
+            <convert:StringToNullableIntConverterEx x:Key="StringToNullableIntConverter"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

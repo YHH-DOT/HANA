@@ -1,0 +1,420 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E74CC6BD-0737-46D6-BB6B-0799DC4AF58E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GMINMES.Win.Reports</RootNamespace>
+    <AssemblyName>GMINMES.Win.Reports</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Dev\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Docs.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Office.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Wizard, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Export, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraVerticalGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CM110110P20.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CM110110P20.Designer.cs">
+      <DependentUpon>CM110110P20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomDesigner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomDesigner.Designer.cs">
+      <DependentUpon>CustomDesigner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DB\PgTablesDs.cs">
+      <DependentUpon>PgTablesDs.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DB\PgTablesDs.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PgTablesDs.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DB\PgTablesRpt.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DB\PgTablesRpt.Designer.cs">
+      <DependentUpon>PgTablesRpt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CMXPR10.cs">
+      <DependentUpon>CMXPR10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CMXPR10.Designer.cs">
+      <DependentUpon>CMXPR10.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="PD\PD210210D10.cs">
+      <DependentUpon>PD210210D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PD\PD210210D10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PD210210D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PD\PD210210P20.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD\PD210210P20.Designer.cs">
+      <DependentUpon>PD210210P20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD\PD210250D10.cs">
+      <DependentUpon>PD210250D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PD\PD210250D10.Designer.cs">
+      <DependentUpon>PD210250D10.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="PD\PD210250P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD\PD210250P10.Designer.cs">
+      <DependentUpon>PD210250P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PD\PD210210P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PD\PD210210P10.Designer.cs">
+      <DependentUpon>PD210210P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PM\PM150110D10.cs">
+      <DependentUpon>PM150110D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PM\PM150110D10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PM150110D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PM\PM150110P20.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PM\PM150110P20.Designer.cs">
+      <DependentUpon>PM150110P20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="CM110110P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CM110110P10.Designer.cs">
+      <DependentUpon>CM110110P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PDXPR10.cs">
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PDXPR10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PS210110D10.cs">
+      <DependentUpon>PS210110D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PS210110D10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PS210110D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PS210210P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PS\PS210210P10.Designer.cs">
+      <DependentUpon>PS210210P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PS210310D10.cs">
+      <DependentUpon>PS210310D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PS210310D10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PS210310D10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PM\PM150110P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PM\PM150110P10.Designer.cs">
+      <DependentUpon>PM150110P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PS210310P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PS\PS210310P10.Designer.cs">
+      <DependentUpon>PS210310P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PS\PS210110P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PS\PS210110P10.Designer.cs">
+      <DependentUpon>PS210110P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportLib.cs" />
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CM110110P20.resx">
+      <DependentUpon>CM110110P20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomDesigner.resx">
+      <DependentUpon>CustomDesigner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DB\PgTablesRpt.resx">
+      <DependentUpon>PgTablesRpt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD\PD210210P20.resx">
+      <DependentUpon>PD210210P20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD\PD210250P10.resx">
+      <DependentUpon>PD210250P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PD\PD210210P10.resx">
+      <DependentUpon>PD210210P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\PM150110P20.resx">
+      <DependentUpon>PM150110P20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CM110110P10.resx">
+      <DependentUpon>CM110110P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PS\PS210210P10.resx">
+      <DependentUpon>PS210210P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PM\PM150110P10.resx">
+      <DependentUpon>PM150110P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PS\PS210310P10.resx">
+      <DependentUpon>PS210310P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PS\PS210110P10.resx">
+      <DependentUpon>PS210110P10.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GMINMES.CL\GMINMES.CL.csproj">
+      <Project>{6d4c5e25-88f4-46c3-a301-2f91ff579ac0}</Project>
+      <Name>GMINMES.CL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Models\GMINMES.Models.csproj">
+      <Project>{be2cd573-4126-4799-9f3a-54f18764251f}</Project>
+      <Name>GMINMES.Models</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Util\GMINMES.Util.csproj">
+      <Project>{c909cfb9-8454-47e8-b2d2-8bd341d7f856}</Project>
+      <Name>GMINMES.Util</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Common\GMINMES.Win.Comm.csproj">
+      <Project>{44303271-06b1-47cb-960f-0c17fa9c1a04}</Project>
+      <Name>GMINMES.Win.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Utils\GMINMES.Win.Utils.csproj">
+      <Project>{777d6ca2-eac4-40f2-9fdb-23b0a3bb76b0}</Project>
+      <Name>GMINMES.Win.Utils</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View\GMINMES.View.csproj">
+      <Project>{76a269c0-439c-4dd2-ab33-77267a95a587}</Project>
+      <Name>GMINMES.View</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DB\PgTablesDs.xsc">
+      <DependentUpon>PgTablesDs.xsd</DependentUpon>
+    </None>
+    <None Include="DB\PgTablesDs.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PgTablesDs.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DB\PgTablesDs.xss">
+      <DependentUpon>PgTablesDs.xsd</DependentUpon>
+    </None>
+    <None Include="CMXPR10.xsc">
+      <DependentUpon>CMXPR10.xsd</DependentUpon>
+    </None>
+    <None Include="CMXPR10.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CMXPR10.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CMXPR10.xss">
+      <DependentUpon>CMXPR10.xsd</DependentUpon>
+    </None>
+    <None Include="PD\PD210210D10.xsc">
+      <DependentUpon>PD210210D10.xsd</DependentUpon>
+    </None>
+    <None Include="PD\PD210210D10.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PD210210D10.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PD\PD210210D10.xss">
+      <DependentUpon>PD210210D10.xsd</DependentUpon>
+    </None>
+    <None Include="PM\PM150110D10.xsc">
+      <DependentUpon>PM150110D10.xsd</DependentUpon>
+    </None>
+    <None Include="PM\PM150110D10.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PM150110D10.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PM\PM150110D10.xss">
+      <DependentUpon>PM150110D10.xsd</DependentUpon>
+    </None>
+    <None Include="PS\PDXPR10.xsc">
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+    </None>
+    <None Include="PS\PDXPR10.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PDXPR10.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PS\PDXPR10.xss">
+      <DependentUpon>PDXPR10.xsd</DependentUpon>
+    </None>
+    <None Include="PS\PS210110D10.xsc">
+      <DependentUpon>PS210110D10.xsd</DependentUpon>
+    </None>
+    <None Include="PS\PS210110D10.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PS210110D10.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PS\PS210110D10.xss">
+      <DependentUpon>PS210110D10.xsd</DependentUpon>
+    </None>
+    <None Include="PD\PD210250D10.xsc">
+      <DependentUpon>PD210250D10.xsd</DependentUpon>
+    </None>
+    <None Include="PD\PD210250D10.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PD210250D10.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="PD\PD210250D10.xss">
+      <DependentUpon>PD210250D10.xsd</DependentUpon>
+    </None>
+    <None Include="PS\PS210310D10.xsc">
+      <DependentUpon>PS210310D10.xsd</DependentUpon>
+    </None>
+    <None Include="PS\PS210310D10.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PS210310D10.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="PS\PS210310D10.xss">
+      <DependentUpon>PS210310D10.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

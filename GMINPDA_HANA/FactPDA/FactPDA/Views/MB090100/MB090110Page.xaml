@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               x:Class="FactPDA.Views.MB090110Page"
+               Title="품목선택">
+
+    <ContentPage.Content>
+        <StackLayout x:Name="layout">
+            <!-- 검색조건 -->
+            <StackLayout>
+                <Grid VerticalOptions="FillAndExpand"  >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="품목구분" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3"  Value="품목구분이 고객자산인 품목만 조회됩니다." CellType="GridData"></fact:LabelEx>
+                    <!--
+                    <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" BackgroundColor="#effbe8">
+                        <StackLayout Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalOptions="Start">
+                            <fact:RadioButtonEx x:Name="rdoITEMM_CLS_1" Text=" 용기" StyleId = "20" Margin="0,0,20,0"></fact:RadioButtonEx>
+                            <fact:RadioButtonEx x:Name="rdoITEMM_CLS_2" Text=" 라벨" StyleId = "30" ></fact:RadioButtonEx>
+                        </StackLayout>
+                    </Frame>
+                    -->
+
+                    <fact:LabelEx Grid.Row="1" Grid.Column="0" Value="검색어" CellType="GridCaptionEp"></fact:LabelEx>
+                    <Frame Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3" BackgroundColor="#effbe8">
+                        <Entry x:Name="txtFIND_TEXT" HorizontalTextAlignment="Start" MaxLength="40"></Entry>
+                    </Frame>
+                </Grid>
+            </StackLayout>
+            <!-- // 검색조건 -->
+            <!-- 리스트 Head -->
+            <StackLayout Margin="0,5,0,0">
+                <Grid VerticalOptions="FillAndExpand"  >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="품목코드" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" Value="품명" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="3" Value="규격" CellType="GridCaption"></fact:LabelEx>
+                </Grid>
+            </StackLayout>
+
+            <!-- 리스트 Detail -->
+            <ListView x:Name="listView"
+                      SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                      ItemsSource="{Binding Items}"
+                      HasUnevenRows="True"
+                      SeparatorColor="Transparent"
+                      IsPullToRefreshEnabled="True">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <StackLayout BackgroundColor="{Binding IsSelected,  Converter={StaticResource SelectBoolToColorConverter}}" Padding="1">
+                                <Grid VerticalOptions="FillAndExpand"  >
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"></RowDefinition>
+                                        <RowDefinition Height="Auto"></RowDefinition>
+                                        <RowDefinition Height="Auto"></RowDefinition>
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                    </Grid.ColumnDefinitions>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="0" CellType="GridData" Value="{Binding ITEM_CD}"></fact:LabelEx>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="2" CellType="GridData" Value="{Binding ITEM_NM}" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="3" CellType="GridData" Value="{Binding ITEM_SIZE}" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                                </Grid>
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <!-- 버튼처리영역 -->
+            <Grid VerticalOptions="EndAndExpand" ColumnSpacing="5" BackgroundColor="#c1c1c1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+
+                <fact:ButtonEx Grid.Row="0" Grid.Column="3" Text="조회" Clicked="btnQryProc_Clicked" CellType="EndBtn_Sh"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="4" Text="확인"   Clicked="btnRtnProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+            </Grid>
+        </StackLayout>
+    </ContentPage.Content>
+</fact:BasePage>
+ 
+ 

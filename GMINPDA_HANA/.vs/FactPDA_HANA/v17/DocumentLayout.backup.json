@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\source\\GMINMES_HANA\\GMINPDA_HANA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|c:\\source\\gminmes_hana\\gminpda_hana\\factpda\\factpda\\views\\userchangepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3B1A260-1E4D-4156-93FA-498D64756151}|FactPDA\\FactPDA\\FactPDA.csproj|solutionrelative:factpda\\factpda\\views\\userchangepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserChangePage.xaml.cs",
+              "DocumentMoniker": "C:\\source\\GMINMES_HANA\\GMINPDA_HANA\\FactPDA\\FactPDA\\Views\\UserChangePage.xaml.cs",
+              "RelativeDocumentMoniker": "FactPDA\\FactPDA\\Views\\UserChangePage.xaml.cs",
+              "ToolTip": "C:\\source\\GMINMES_HANA\\GMINPDA_HANA\\FactPDA\\FactPDA\\Views\\UserChangePage.xaml.cs",
+              "RelativeToolTip": "FactPDA\\FactPDA\\Views\\UserChangePage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T01:29:24.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage   xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               x:Class="FactPDA.Views.NoticePage"
+               Title="공지사항">
+
+    <ContentPage.Content>        
+        <StackLayout x:Name="layout">
+            <StackLayout>
+                <Grid VerticalOptions="FillAndExpand" Margin="0,5,0,0" >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>                        
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="공지제목" CellType="GridCaption"></fact:LabelEx>
+                </Grid>                
+            </StackLayout>            
+            
+            <!-- 공지사항 LIST -->
+            <!-- IsRefreshing="{Binding IsBusy, Mode=OneWay}" -->
+            <Grid HorizontalOptions="Start">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>                    
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+
+                <StackLayout Grid.Row="0" Grid.Column="0">
+                    <ListView  x:Name="listView"
+                    SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                    ItemsSource="{Binding Items}"
+                    HasUnevenRows="True"
+                    SeparatorColor="Transparent"
+                    IsPullToRefreshEnabled="False">
+                        <ListView.ItemTemplate>
+                            <DataTemplate>
+                                <ViewCell>
+                                    <StackLayout BackgroundColor="{Binding IsSelected,  Converter={StaticResource SelectBoolToColorConverter}}" Padding="3">
+                                        <Grid VerticalOptions="FillAndExpand"  >
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto"></RowDefinition>
+                                            </Grid.RowDefinitions>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"></ColumnDefinition>
+                                            </Grid.ColumnDefinitions>
+
+                                            <fact:LabelEx Grid.Row="0" Grid.Column="0" LabelHorizontalTextAlignment="Start" CellType="GridData" Value="{Binding NOTI_TITLE}"></fact:LabelEx>
+                                        </Grid>
+                                    </StackLayout>
+                                </ViewCell>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </StackLayout>                
+
+                <!-- 공지사항 내용 -->
+                <Frame Grid.Row="2" Grid.Column="0" BackgroundColor="#effbe8">
+                    <Label x:Name="lblNOTI_CONT" HorizontalTextAlignment="Start" VerticalTextAlignment="Start" Margin="10,10,10,10"></Label>
+                </Frame>
+            </Grid>            
+
+            <!-- 버튼처리영역 -->
+            <Grid VerticalOptions="EndAndExpand" ColumnSpacing="5" BackgroundColor="#c1c1c1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions> 
+                <Button Grid.Row="0" Grid.Column="3" Text="조회" Clicked="btnQryProc_Clicked" BackgroundColor="#0054a6" TextColor="#ffffff"></Button>
+                <Button Grid.Row="0" Grid.Column="4" Text="확인" Clicked="btnRtnProc_Clicked" BackgroundColor="#0054a6" TextColor="#ffffff"></Button>
+            </Grid>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
+ 

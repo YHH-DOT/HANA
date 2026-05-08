@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               x:Class="FactPDA.Views.MB170110Page"
+               Title="공지사항 상세조회">
+
+    <ContentPage.Content>
+        <StackLayout x:Name="layout">
+            <!-- 리스트 Head -->
+            <ScrollView>
+            <StackLayout>
+                <Grid VerticalOptions="FillAndExpand"  >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="700"></RowDefinition>
+
+                        </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="순번" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3"  Value="{Binding SelectedItemMaster.NOTI_SQ}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="1" Grid.Column="0" Value="게시일자" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3"  Value="{Binding SelectedItemMaster.NOTI_STDT}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="2" Grid.Column="0" Value="종료일자" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="3"  Value="{Binding SelectedItemMaster.NOTI_ENDT}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="3" Grid.Column="0" Value="제목" CellType="GridCaptionEp"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="3" Value="{Binding SelectedItemMaster.NOTI_TITLE}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="4" Value="내        용" CellType="GridCaptionEp" LabelHorizontalTextAlignment="Center"></fact:LabelEx>
+                        <fact:LabelEx Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="4" Value="{Binding SelectedItemMaster.NOTI_CONTS}" CellType="GridData" LabelHorizontalTextAlignment="Start" LabelVerticalTextAlignment="Start"></fact:LabelEx>
+                </Grid>
+            </StackLayout>
+            </ScrollView>
+          
+                <!-- 리스트 Detail -->
+                <!--<ListView x:Name="listView"
+                      SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                      ItemsSource="{Binding Items}"
+                      HasUnevenRows="True"
+                      SeparatorColor="Transparent"
+                      IsPullToRefreshEnabled="False">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                        <ViewCell x:Name="viewCell">
+                            <StackLayout BackgroundColor="{Binding IsSelected,  Converter={StaticResource SelectBoolToColorConverter}}" Padding="3">
+                                    <Grid VerticalOptions="FillAndExpand"  >
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="400"></RowDefinition>
+                                        </Grid.RowDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                        </Grid.ColumnDefinitions>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="4" Value="{Binding SelectedItemMaster.NOTI_CONTS}" CellType="GridData" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+
+                                </Grid>
+                                </StackLayout>
+                            </ViewCell>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>-->
+            
+
+            <!-- 버튼처리영역 -->
+            <Grid VerticalOptions="EndAndExpand" ColumnSpacing="5" BackgroundColor="#c1c1c1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+
+                <fact:ButtonEx Grid.Row="0" Grid.Column="4" Text="닫기" Clicked="btnRtnProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+            </Grid>
+        </StackLayout>
+    </ContentPage.Content>
+</fact:BasePage>
+ 

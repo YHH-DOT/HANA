@@ -1,0 +1,515 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{116884DF-D50B-43F5-83DB-28498EA52D9A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GMINMES.Win</RootNamespace>
+    <AssemblyName>GMINMES.Win</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <PublishUrl>C:\ITG\HANA\MES\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>http://sf.gmin.co.kr/HANA/</InstallUrl>
+    <SupportUrl>http://gmin.co.kr/%3fact=board&amp;bbs_code=sub4_1</SupportUrl>
+    <TargetCulture>ko-KR</TargetCulture>
+    <ProductName>GMINMES</ProductName>
+    <PublisherName>글로벌제조혁신네트웍</PublisherName>
+    <SuiteName>MES</SuiteName>
+    <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
+    <WebPage>publish.htm</WebPage>
+    <ApplicationRevision>133</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>MES.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>32FF916C935773F9580F244392EBCA181C0565C0</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <TargetZone>Internet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Dev\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="DevExpress.BonusSkins.v18.1" />
+    <Reference Include="DevExpress.Charts.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.CodeParser.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dashboard.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Images.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Pdf.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Export, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Spreadsheet.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v18.1" />
+    <Reference Include="DevExpress.Sparkline.v18.1.Core" />
+    <Reference Include="DevExpress.Utils.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpo.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Wizard, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v18.1" />
+    <Reference Include="DevExpress.XtraGauges.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraLayout.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraNavBar.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpreadsheet.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Transactions.Bridge, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="SMDiagnostics, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.IdentityModel" />
+    <Reference Include="System.IdentityModel.Selectors" />
+    <Reference Include="System.Messaging" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.DurableInstancing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.ServiceModel.Activation" />
+    <Reference Include="System.ServiceModel.Internals, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ChangeCorpForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangeCorpForm.Designer.cs">
+      <DependentUpon>ChangeCorpForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\DASHBOARD10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\DASHBOARD10.designer.cs">
+      <DependentUpon>DASHBOARD10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\MO108050L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\MO108050L10.Designer.cs">
+      <DependentUpon>MO108050L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\MO108040L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\MO108040L10.Designer.cs">
+      <DependentUpon>MO108040L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\MO108030L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\MO108030L10.Designer.cs">
+      <DependentUpon>MO108030L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\MO108020L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\MO108020L10.Designer.cs">
+      <DependentUpon>MO108020L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\MO108010L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\MO108010L10.Designer.cs">
+      <DependentUpon>MO108010L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\MON_TYPE2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\MON_TYPE2.Designer.cs">
+      <DependentUpon>MON_TYPE2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\MON_TYPE1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\MON_TYPE1.Designer.cs">
+      <DependentUpon>MON_TYPE1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\DashBoardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\DashBoardForm.Designer.cs">
+      <DependentUpon>DashBoardForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashBoards\DashBoardSettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashBoards\DashBoardSettingForm.Designer.cs">
+      <DependentUpon>DashBoardSettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HomeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomeForm.Designer.cs">
+      <DependentUpon>HomeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="SkinSelector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SkinSelector.Designer.cs">
+      <DependentUpon>SkinSelector.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChangePwdForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangePwdForm.Designer.cs">
+      <DependentUpon>ChangePwdForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ChangeCorpForm.resx">
+      <DependentUpon>ChangeCorpForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\DASHBOARD10.resx">
+      <DependentUpon>DASHBOARD10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\MO108050L10.resx">
+      <DependentUpon>MO108050L10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\MO108040L10.resx">
+      <DependentUpon>MO108040L10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\MO108030L10.resx">
+      <DependentUpon>MO108030L10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\MO108020L10.resx">
+      <DependentUpon>MO108020L10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\MO108010L10.resx">
+      <DependentUpon>MO108010L10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\MON_TYPE2.resx">
+      <DependentUpon>MON_TYPE2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\MON_TYPE1.resx">
+      <DependentUpon>MON_TYPE1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\DashBoardForm.resx">
+      <DependentUpon>DashBoardForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashBoards\DashBoardSettingForm.resx">
+      <DependentUpon>DashBoardSettingForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomeForm.resx">
+      <DependentUpon>HomeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SkinSelector.resx">
+      <DependentUpon>SkinSelector.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChangePwdForm.resx">
+      <DependentUpon>ChangePwdForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <Content Include="Files\QCD.pdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="packages.config" />
+    <None Include="PatchNote\2018-04-18 패치노트.docx">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="PatchNote\여기에 작성.docx">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GMINMES.CL\GMINMES.CL.csproj">
+      <Project>{6D4C5E25-88F4-46C3-A301-2F91FF579AC0}</Project>
+      <Name>GMINMES.CL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Models\GMINMES.Models.csproj">
+      <Project>{be2cd573-4126-4799-9f3a-54f18764251f}</Project>
+      <Name>GMINMES.Models</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Util\GMINMES.Util.csproj">
+      <Project>{c909cfb9-8454-47e8-b2d2-8bd341d7f856}</Project>
+      <Name>GMINMES.Util</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.CD\GMINMES.View.CD.csproj">
+      <Project>{88aee7ed-24b6-4780-8bb6-5bec523fcbb1}</Project>
+      <Name>GMINMES.View.CD</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.ED\GMINMES.View.ED.csproj">
+      <Project>{28224d06-94d0-492c-b7d1-4d9f313e853d}</Project>
+      <Name>GMINMES.View.ED</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.EM\GMINMES.View.EM.csproj">
+      <Project>{2d79ae5e-0e4c-49e6-bbbe-8a15513da9d8}</Project>
+      <Name>GMINMES.View.EM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.ES\GMINMES.View.ES.csproj">
+      <Project>{4126ccc5-58ac-4dc5-9a03-01766624b54c}</Project>
+      <Name>GMINMES.View.ES</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.MM\GMINMES.View.MM.csproj">
+      <Project>{094d2bb3-f9e3-40ce-8f85-ee1d7ae72949}</Project>
+      <Name>GMINMES.View.MM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.PD\GMINMES.View.PD.csproj">
+      <Project>{f25be980-b64b-4af9-a5a7-14db46c843db}</Project>
+      <Name>GMINMES.View.PD</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.PM\GMINMES.View.PM.csproj">
+      <Project>{e0f0badd-c8fa-46e5-bd24-216f5fb33e39}</Project>
+      <Name>GMINMES.View.PM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.PS\GMINMES.View.PS.csproj">
+      <Project>{2db637cf-7872-43da-95e5-e4d5c3f9d409}</Project>
+      <Name>GMINMES.View.PS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.QC\GMINMES.View.QC.csproj">
+      <Project>{0395a7ec-b518-4a0a-8790-2b40a0cd91cf}</Project>
+      <Name>GMINMES.View.QC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.QD\GMINMES.View.QD.csproj">
+      <Project>{97b09f47-37ae-4b42-bb3f-fca6829186af}</Project>
+      <Name>GMINMES.View.QD</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.RM\GMINMES.View.RM.csproj">
+      <Project>{d26f289f-6401-4f92-afea-c32c29b51578}</Project>
+      <Name>GMINMES.View.RM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View.SM\GMINMES.View.SM.csproj">
+      <Project>{293469a2-d9e9-4234-8b7b-deeed9b8267c}</Project>
+      <Name>GMINMES.View.SM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Common\GMINMES.Win.Comm.csproj">
+      <Project>{44303271-06b1-47cb-960f-0c17fa9c1a04}</Project>
+      <Name>GMINMES.Win.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Utils\GMINMES.Win.Utils.csproj">
+      <Project>{777d6ca2-eac4-40f2-9fdb-23b0a3bb76b0}</Project>
+      <Name>GMINMES.Win.Utils</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View\GMINMES.View.csproj">
+      <Project>{76a269c0-439c-4dd2-ab33-77267a95a587}</Project>
+      <Name>GMINMES.View</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="fact_erp_icon_32.ico" />
+    <None Include="Resources\LoginButton.png" />
+    <None Include="Resources\Login.png" />
+    <None Include="Resources\Login_mes.png" />
+    <Content Include="Files\1050\loading.png" />
+    <Content Include="Files\1050\login.png" />
+    <Content Include="Files\common_old\loading.png" />
+    <Content Include="Files\common_old\login.png" />
+    <Content Include="Files\common\loading.png" />
+    <Content Include="Files\common\login.png" />
+    <Content Include="loading.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="login.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="MES.ico" />
+    <Content Include="Resources\FactMESLoginImage3.png" />
+    <None Include="Resources\loginbutton2.png" />
+    <None Include="Resources\loginbutton21.png" />
+    <Content Include="SampleFile\여기에샘플을넣어주세요.txt" />
+    <Content Include="주의사항.txt" />
+    <None Include="Resources\btnLogin.png" />
+    <None Include="Resources\IcoLogin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5%28x86 및 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Dlls\" />
+    <Folder Include="DotNetFX45\" />
+    <Folder Include="WindowsInstaller4_5\" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

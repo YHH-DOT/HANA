@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               x:Class="FactPDA.Views.MB030100Page"
+               Title="작업지시서조회">
+
+    <ContentPage.Content>
+
+        <Grid VerticalOptions="FillAndExpand"  >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition x:Name="hghBUTTONROW" Height="50"></RowDefinition>
+            </Grid.RowDefinitions>
+
+            <!-- 업무처리영역 시작-->
+            <Grid Grid.Row="0" VerticalOptions="FillAndExpand">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="AUTO"></RowDefinition>
+                    <RowDefinition Height="AUTO"></RowDefinition>
+                    <RowDefinition Height="*"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="0.5*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="지시일자" CellType="GridCaptionEp"></fact:LabelEx>
+                <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3">
+                    <StackLayout Orientation="Horizontal" BackgroundColor="White">
+                        <DatePicker x:Name="dtePDIR_STDT" Format="yyyy-MM-dd">
+                        </DatePicker>
+                        <Label Text="~" Margin="10,0,10,0" />
+                        <DatePicker x:Name="dtePDIR_ENDT" Format="yyyy-MM-dd">
+                        </DatePicker>
+                        <Button x:Name="btnDATE_PRM" Text="전달" Clicked="btnDate_Clicked"></Button>
+                        <Button x:Name="btnDATE_PRV" Text="전주" Clicked="btnDate_Clicked"></Button>
+                        <Button x:Name="btnDATE_NOW" Text="금주" Clicked="btnDate_Clicked"></Button>
+                    </StackLayout>
+                </Frame>                
+
+                <StackLayout Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4" Margin="0,5,0,0">
+                    <Grid VerticalOptions="FillAndExpand"  >
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"></RowDefinition>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                            <ColumnDefinition Width="*"></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+
+                        <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="생산일자" CellType="GridCaption"></fact:LabelEx>
+                        <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" Value="품명" CellType="GridCaption"></fact:LabelEx>
+                        <fact:LabelEx Grid.Row="0" Grid.Column="4" Value="지시수량" CellType="GridCaption"></fact:LabelEx>
+                        <fact:LabelEx Grid.Row="0" Grid.Column="5" Value="양품수량" CellType="GridCaption"></fact:LabelEx>
+                        <fact:LabelEx Grid.Row="0" Grid.Column="6" Value="불량수량" CellType="GridCaption"></fact:LabelEx>
+                    </Grid>
+                </StackLayout>
+
+                <!-- 리스트 Detail -->
+                <ListView Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="4"  x:Name="listView"
+                    SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                    ItemsSource="{Binding Items}"
+                    HasUnevenRows="True"
+                    SeparatorColor="Transparent"
+                    IsPullToRefreshEnabled="False">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <ViewCell>
+                                <StackLayout BackgroundColor="{Binding IsSelected,  Converter={StaticResource SelectBoolToColorConverter}}" Padding="1">
+                                    <Grid VerticalOptions="FillAndExpand"  >
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto"></RowDefinition>
+                                            <RowDefinition Height="Auto"></RowDefinition>
+                                            <RowDefinition Height="Auto"></RowDefinition>
+                                        </Grid.RowDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                            <ColumnDefinition Width="*"></ColumnDefinition>
+                                        </Grid.ColumnDefinitions>
+
+                                        <fact:LabelEx Grid.Row="0" Grid.Column="0" CellType="GridData" Value="{Binding PD_STDT}"></fact:LabelEx>
+                                        <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" CellType="GridData" Value="{Binding ITEM_NM}" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                                        <fact:LabelEx Grid.Row="0" Grid.Column="4" CellType="GridData" Value="{Binding PDIR_QTY, StringFormat=' {0:N0}'}" LabelHorizontalTextAlignment="End"></fact:LabelEx>
+                                        <fact:LabelEx Grid.Row="0" Grid.Column="5" CellType="GridData" Value="{Binding SPRO_QTY, StringFormat=' {0:N0}'}" LabelHorizontalTextAlignment="End"></fact:LabelEx>
+                                        <fact:LabelEx Grid.Row="0" Grid.Column="6" CellType="GridData" Value="{Binding SBAD_QTY, StringFormat=' {0:N0}'}" LabelHorizontalTextAlignment="End"></fact:LabelEx>
+                                    </Grid>
+                                </StackLayout>
+                            </ViewCell>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </Grid>
+            <!-- 업무처리영역 종료-->
+
+            <!-- 처리버튼영역 시작-->
+            <Grid Grid.Row="1" ColumnSpacing="5"  BackgroundColor="#c1c1c1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>                    
+                </Grid.ColumnDefinitions>
+
+                <fact:ButtonEx Grid.Row="0" Grid.Column="2" Text="검사등록" Clicked="btnOthProc_Clicked"      CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="3" Text="자료조회" Clicked="btnQryProc_Clicked"      CellType="EndBtn_Sh"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="4" Text="메인메뉴" Clicked="btnRtnProc_Clicked"      CellType="EndBtn"></fact:ButtonEx>
+            </Grid>
+            <!-- 처리버튼영역 종료-->
+        </Grid>
+    </ContentPage.Content>
+</fact:BasePage>
+ 
+ 

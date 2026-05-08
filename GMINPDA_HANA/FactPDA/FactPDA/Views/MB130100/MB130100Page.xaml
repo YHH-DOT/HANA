@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<fact:BasePage xmlns="http://xamarin.com/schemas/2014/forms"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+               x:Class="FactPDA.Views.MB130100Page"
+               Title="발주서조회">
+
+    <ContentPage.Content>
+        <StackLayout x:Name="layout">
+            <fact:LabelEx Value="검색조건" CellType="MiddleTitle"></fact:LabelEx>
+            <!-- 검색조건 -->
+            <StackLayout>
+                <Grid VerticalOptions="FillAndExpand"  >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="0.8*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="0.8*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <!-- 납기   일자 -->
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="발주일자" CellType="GridCaptionEp"></fact:LabelEx>
+                    <Frame Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3">
+                        <StackLayout Orientation="Horizontal" BackgroundColor="White">
+                            <DatePicker x:Name="dteOrder_STDT" Format="yyyy-MM-dd">
+                            </DatePicker>
+                            <Label Text="~" Margin="10,0,10,0" />
+                            <DatePicker x:Name="dteOrder_ENDT" Format="yyyy-MM-dd">
+                            </DatePicker>
+                        </StackLayout>
+                    </Frame>
+                
+                    <!-- 입고거래처 -->
+                    <fact:LabelEx Grid.Row="1" Grid.Column="0" Value=" 발주거래처" CellType="GridCaptionEp"></fact:LabelEx>
+                    <Frame Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3">
+                        <Entry x:Name="txtVEND_NM" HorizontalTextAlignment="Start" BackgroundColor="#effbe8"></Entry>
+                    </Frame>
+                </Grid>
+            </StackLayout>
+            <!-- // 검색조건 -->
+            <!-- 리스트 Head -->
+            <StackLayout>
+                <Grid VerticalOptions="FillAndExpand" Margin="0,5,0,0" >
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="0" Value="거래처명" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" Value="품명" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="4" Value="발주수량" CellType="GridCaption"></fact:LabelEx>
+                    <fact:LabelEx Grid.Row="0" Grid.Column="5" Value="미입고" CellType="GridCaption"></fact:LabelEx>
+                </Grid>
+            </StackLayout>
+
+            <!-- 리스트 Detail -->
+            <ListView x:Name="listView"
+                      SelectedItem="{Binding SelectedItem, Mode=TwoWay}"
+                      ItemsSource="{Binding Items}"
+                      HasUnevenRows="True"
+                      SeparatorColor="Transparent"
+                      IsPullToRefreshEnabled="False">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <StackLayout BackgroundColor="{Binding IsSelected,  Converter={StaticResource SelectBoolToColorConverter}}" Padding="3">
+                                <Grid VerticalOptions="FillAndExpand"  >
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"></RowDefinition>
+                                        <RowDefinition Height="Auto"></RowDefinition>
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                        <ColumnDefinition Width="*"></ColumnDefinition>
+                                    </Grid.ColumnDefinitions>
+
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="0" CellType="GridData" Value="{Binding PORD_VEND_NM}"></fact:LabelEx>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3" CellType="GridData" Value="{Binding ITEM_NM}" LabelHorizontalTextAlignment="Start"></fact:LabelEx>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="4" CellType="GridData" Value="{Binding QTY, StringFormat=' {0:N0}'}" LabelHorizontalTextAlignment="End"></fact:LabelEx>
+                                    <fact:LabelEx Grid.Row="0" Grid.Column="5" CellType="GridData" Value="{Binding JAN, StringFormat=' {0:N0}'}" LabelHorizontalTextAlignment="End"></fact:LabelEx>
+                                </Grid>
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <!-- 버튼처리영역 -->
+            <Grid ColumnSpacing="5">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="1" Text="입고처리" Clicked="btnSpcProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="2" Text="사진등록" Clicked="btnOthProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="3" Text="자료조회" Clicked="btnQryProc_Clicked" CellType="EndBtn_Sh"></fact:ButtonEx>
+                <fact:ButtonEx Grid.Row="0" Grid.Column="4" Text="메인메뉴" Clicked="btnRtnProc_Clicked" CellType="EndBtn"></fact:ButtonEx>
+            </Grid>
+        </StackLayout>
+    </ContentPage.Content>
+</fact:BasePage>

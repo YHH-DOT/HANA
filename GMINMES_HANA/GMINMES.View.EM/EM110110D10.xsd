@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="EM110110D10" targetNamespace="http://tempuri.org/EM110110D10.xsd" xmlns:mstns="http://tempuri.org/EM110110D10.xsd" xmlns="http://tempuri.org/EM110110D10.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="EM110110D10" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="EM110110D10" msprop:Generator_UserDSName="EM110110D10">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Main" msprop:Generator_TableClassName="MainDataTable" msprop:Generator_TableVarName="tableMain" msprop:Generator_RowChangedName="MainRowChanged" msprop:Generator_TablePropName="Main" msprop:Generator_RowDeletingName="MainRowDeleting" msprop:Generator_RowChangingName="MainRowChanging" msprop:Generator_RowEvHandlerName="MainRowChangeEventHandler" msprop:Generator_RowDeletedName="MainRowDeleted" msprop:Generator_RowClassName="MainRow" msprop:Generator_UserTableName="Main" msprop:Generator_RowEvArgName="MainRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="A1010" msprop:Generator_ColumnVarNameInTable="columnA1010" msprop:Generator_ColumnPropNameInRow="A1010" msprop:Generator_ColumnPropNameInTable="A1010Column" msprop:Generator_UserColumnName="A1010" type="xs:string" minOccurs="0" />
+              <xs:element name="A1020" msprop:Generator_ColumnVarNameInTable="columnA1020" msprop:Generator_ColumnPropNameInRow="A1020" msprop:Generator_ColumnPropNameInTable="A1020Column" msprop:Generator_UserColumnName="A1020" type="xs:string" minOccurs="0" />
+              <xs:element name="A1030" msprop:Generator_ColumnVarNameInTable="columnA1030" msprop:Generator_ColumnPropNameInRow="A1030" msprop:Generator_ColumnPropNameInTable="A1030Column" msprop:Generator_UserColumnName="A1030" type="xs:string" minOccurs="0" />
+              <xs:element name="A1040" msprop:Generator_ColumnVarNameInTable="columnA1040" msprop:Generator_ColumnPropNameInRow="A1040" msprop:Generator_ColumnPropNameInTable="A1040Column" msprop:Generator_UserColumnName="A1040" type="xs:string" minOccurs="0" />
+              <xs:element name="A1050" msprop:Generator_ColumnVarNameInTable="columnA1050" msprop:Generator_ColumnPropNameInRow="A1050" msprop:Generator_ColumnPropNameInTable="A1050Column" msprop:Generator_UserColumnName="A1050" type="xs:string" minOccurs="0" />
+              <xs:element name="A1060" msprop:Generator_ColumnVarNameInTable="columnA1060" msprop:Generator_ColumnPropNameInRow="A1060" msprop:Generator_ColumnPropNameInTable="A1060Column" msprop:Generator_UserColumnName="A1060" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

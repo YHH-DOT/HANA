@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+             x:Class="FactPDA.Views.BasePage">
+    <ContentPage.ToolbarItems>
+        <fact:ToolbarItemEx Text="사용자명" Order="Primary" x:Name="txtEMP_NM"  Clicked="UserChange_Clicked" />
+        <fact:ToolbarItemEx Text="사용자변경" Order="Primary" Clicked="UserChange_Clicked" Icon="worker.png" />
+        <fact:ToolbarItemEx Text="Logout" Order="Primary" Clicked="Logout_Clicked" Icon="icon_logout.png" />
+    </ContentPage.ToolbarItems>
+</ContentPage>

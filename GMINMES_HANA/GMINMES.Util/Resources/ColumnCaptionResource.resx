@@ -1,0 +1,540 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ASSEMBLY" xml:space="preserve">
+    <value>어셈블리 명</value>
+  </data>
+  <data name="BUTTON_NM" xml:space="preserve">
+    <value>버튼명</value>
+  </data>
+  <data name="BUTTON_NO" xml:space="preserve">
+    <value>버튼순번</value>
+  </data>
+  <data name="CHK" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="CODE_CD" xml:space="preserve">
+    <value>공통코드</value>
+  </data>
+  <data name="CODE_ED_DT" xml:space="preserve">
+    <value>코드적용종료일</value>
+    <comment>YYYYMMDD</comment>
+  </data>
+  <data name="CODE_NM" xml:space="preserve">
+    <value>공통코드명</value>
+  </data>
+  <data name="CODE_NOTES" xml:space="preserve">
+    <value>비고</value>
+  </data>
+  <data name="CODE_OPT_01" xml:space="preserve">
+    <value>옵션1</value>
+  </data>
+  <data name="CODE_OPT_02" xml:space="preserve">
+    <value>옵션2</value>
+  </data>
+  <data name="CODE_OPT_03" xml:space="preserve">
+    <value>옵션3</value>
+  </data>
+  <data name="CODE_OPT_04" xml:space="preserve">
+    <value>옵션4</value>
+  </data>
+  <data name="CODE_OPT_05" xml:space="preserve">
+    <value>옵션5</value>
+  </data>
+  <data name="CODE_PARENT_CD" xml:space="preserve">
+    <value>상위공통코드</value>
+  </data>
+  <data name="CODE_ST_DT" xml:space="preserve">
+    <value>코드적용시작일</value>
+    <comment>YYYYMMDD</comment>
+  </data>
+  <data name="COMMENT" xml:space="preserve">
+    <value>의견</value>
+  </data>
+  <data name="COMPLETE_CNT" xml:space="preserve">
+    <value>최종완료</value>
+  </data>
+  <data name="COMPLETE_DATE" xml:space="preserve">
+    <value>완료일</value>
+  </data>
+  <data name="DATE_FROM" xml:space="preserve">
+    <value>시작일자</value>
+    <comment>YYYYMMDD</comment>
+  </data>
+  <data name="DATE_TO" xml:space="preserve">
+    <value>종료일자</value>
+    <comment>YYYYMMDD</comment>
+  </data>
+  <data name="DAYS_RATE" xml:space="preserve">
+    <value>차이율</value>
+  </data>
+  <data name="DELETE_CNT" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="DESCRIPTION" xml:space="preserve">
+    <value>내용</value>
+  </data>
+  <data name="DEV_DELAY_CNT" xml:space="preserve">
+    <value>개발지체건수</value>
+  </data>
+  <data name="DEV_DELAY_DAYS" xml:space="preserve">
+    <value>개발지체일수</value>
+  </data>
+  <data name="DEV_DELAY_RATE" xml:space="preserve">
+    <value>개발지체율</value>
+  </data>
+  <data name="DEV_END_CNT" xml:space="preserve">
+    <value>개발완료</value>
+  </data>
+  <data name="DEV_ING_CNT" xml:space="preserve">
+    <value>개발진행</value>
+  </data>
+  <data name="DEV_USER_ID" xml:space="preserve">
+    <value>개발자ID</value>
+  </data>
+  <data name="DEV_USER_NM" xml:space="preserve">
+    <value>개발자명</value>
+  </data>
+  <data name="DIFF_DAYS" xml:space="preserve">
+    <value>차이일수</value>
+  </data>
+  <data name="EMP_NO" xml:space="preserve">
+    <value>사원번호</value>
+  </data>
+  <data name="END_DELAY_CNT" xml:space="preserve">
+    <value>완료지체건수</value>
+  </data>
+  <data name="END_DELAY_DAYS" xml:space="preserve">
+    <value>완료지체일수</value>
+  </data>
+  <data name="END_DELAY_RATE" xml:space="preserve">
+    <value>완료지체율</value>
+  </data>
+  <data name="FIELD_IO" xml:space="preserve">
+    <value>IO구분</value>
+  </data>
+  <data name="FIELD_NM" xml:space="preserve">
+    <value>필드명</value>
+  </data>
+  <data name="FIELD_NO" xml:space="preserve">
+    <value>필드순번</value>
+  </data>
+  <data name="FIELD_TYPE" xml:space="preserve">
+    <value>필드속성</value>
+  </data>
+  <data name="FIND_TEXT" xml:space="preserve">
+    <value>검색어</value>
+  </data>
+  <data name="GROUPS" xml:space="preserve">
+    <value>사용자그룹</value>
+  </data>
+  <data name="GROUP_ID" xml:space="preserve">
+    <value>그룹 ID</value>
+  </data>
+  <data name="GROUP_NM" xml:space="preserve">
+    <value>그룹 명</value>
+  </data>
+  <data name="HIER_ID" xml:space="preserve">
+    <value>계층ID</value>
+  </data>
+  <data name="ID" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="INSTANCE" xml:space="preserve">
+    <value>파일명</value>
+  </data>
+  <data name="IP_ADDR" xml:space="preserve">
+    <value>IP 주소</value>
+  </data>
+  <data name="LARGE_ICON" xml:space="preserve">
+    <value>큰 이미지명</value>
+  </data>
+  <data name="LOGIN_DTM" xml:space="preserve">
+    <value>로그인일시</value>
+  </data>
+  <data name="LOGIN_ID" xml:space="preserve">
+    <value>로그인 ID</value>
+  </data>
+  <data name="LOGIN_LOG_ID" xml:space="preserve">
+    <value>로그인 로그 ID</value>
+  </data>
+  <data name="LOGIN_TM" xml:space="preserve">
+    <value>로그인 시간</value>
+  </data>
+  <data name="METHOD_NM" xml:space="preserve">
+    <value>메소드명</value>
+  </data>
+  <data name="MNU_ID" xml:space="preserve">
+    <value>메뉴 ID</value>
+  </data>
+  <data name="MNU_NM" xml:space="preserve">
+    <value>메뉴 명</value>
+  </data>
+  <data name="MNU_SORT_SEQ" xml:space="preserve">
+    <value>정렬순서</value>
+  </data>
+  <data name="MODULE_ID" xml:space="preserve">
+    <value>모듈 ID</value>
+  </data>
+  <data name="MODULE_NM" xml:space="preserve">
+    <value>모듈 명</value>
+  </data>
+  <data name="MODULE_NO" xml:space="preserve">
+    <value>모듈순번</value>
+  </data>
+  <data name="MODULE_TYPE" xml:space="preserve">
+    <value>모듈구분</value>
+  </data>
+  <data name="NM" xml:space="preserve">
+    <value>명칭</value>
+  </data>
+  <data name="NM_SPACE" xml:space="preserve">
+    <value>네임스페이스</value>
+  </data>
+  <data name="NOTICE_NO" xml:space="preserve">
+    <value>NO</value>
+  </data>
+  <data name="PARENT_GROUP" xml:space="preserve">
+    <value>상위그룹</value>
+  </data>
+  <data name="PARENT_GROUP_ID" xml:space="preserve">
+    <value>상위 그룹 ID</value>
+  </data>
+  <data name="PARENT_HIER_ID" xml:space="preserve">
+    <value>상위계층ID</value>
+  </data>
+  <data name="PARENT_MENU" xml:space="preserve">
+    <value>상위메뉴</value>
+  </data>
+  <data name="PARENT_MNU_ID" xml:space="preserve">
+    <value>상위 메뉴 ID</value>
+  </data>
+  <data name="PARENT_ROLE" xml:space="preserve">
+    <value>권한그룹</value>
+  </data>
+  <data name="PARENT_ROLE_ID" xml:space="preserve">
+    <value>상위 권한 ID</value>
+  </data>
+  <data name="PERMISSION" xml:space="preserve">
+    <value>데이터 편집 허용권한</value>
+  </data>
+  <data name="PLAN_DAYS" xml:space="preserve">
+    <value>계획일수</value>
+  </data>
+  <data name="PLAN_ED_DATE" xml:space="preserve">
+    <value>계획종료일</value>
+  </data>
+  <data name="PLAN_ST_DATE" xml:space="preserve">
+    <value>계획시작일</value>
+  </data>
+  <data name="PRDT_SPC_CAT_CD" xml:space="preserve">
+    <value>스펙분류코드</value>
+    <comment>PRDT_SPC_CAT_CD</comment>
+  </data>
+  <data name="PRDT_SPC_CAT_NM" xml:space="preserve">
+    <value>스펙분류명</value>
+    <comment>PRDT_SPC_CAT_NM</comment>
+  </data>
+  <data name="PRDT_SPC_CAT_NOTES" xml:space="preserve">
+    <value>비고사항</value>
+    <comment>PRDT_SPC_CAT_NOTES</comment>
+  </data>
+  <data name="PRDT_SPC_CAT_PARENT_CD" xml:space="preserve">
+    <value>상위스펙코드</value>
+    <comment>PRDT_SPC_CAT_PARENT_ID</comment>
+  </data>
+  <data name="PRDT_SPC_VAL_CD" xml:space="preserve">
+    <value>스펙내용코드</value>
+    <comment>PRDT_SPC_VAL_CD</comment>
+  </data>
+  <data name="PRDT_SPC_VAL_NM" xml:space="preserve">
+    <value>스펙내용값</value>
+    <comment>PRDT_SPC_VAL_NM</comment>
+  </data>
+  <data name="PROC_COMMENT" xml:space="preserve">
+    <value>처리의견</value>
+  </data>
+  <data name="PROC_DATE" xml:space="preserve">
+    <value>처리일자</value>
+  </data>
+  <data name="PROC_NO" xml:space="preserve">
+    <value>처리순번</value>
+  </data>
+  <data name="PROC_RATE" xml:space="preserve">
+    <value>진척율</value>
+  </data>
+  <data name="PROC_STATUS" xml:space="preserve">
+    <value>처리상태</value>
+  </data>
+  <data name="PROC_USER_ID" xml:space="preserve">
+    <value>처리자ID</value>
+  </data>
+  <data name="PROC_USER_NM" xml:space="preserve">
+    <value>처리자명</value>
+  </data>
+  <data name="PROJECT_CD" xml:space="preserve">
+    <value>프로젝트코드</value>
+  </data>
+  <data name="PROJECT_ID" xml:space="preserve">
+    <value>프로젝트ID</value>
+  </data>
+  <data name="PROJECT_NM" xml:space="preserve">
+    <value>프로젝트명</value>
+  </data>
+  <data name="PROJECT_PID" xml:space="preserve">
+    <value>상위프로젝트ID</value>
+  </data>
+  <data name="PRT_YN" xml:space="preserve">
+    <value>인쇄권한</value>
+    <comment>Y/N</comment>
+  </data>
+  <data name="PWD" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="READY_CNT" xml:space="preserve">
+    <value>개발대기</value>
+  </data>
+  <data name="REAL_DAYS" xml:space="preserve">
+    <value>실행일수</value>
+  </data>
+  <data name="REAL_ED_DATE" xml:space="preserve">
+    <value>실행종료일</value>
+  </data>
+  <data name="REAL_ST_DATE" xml:space="preserve">
+    <value>실행시작일</value>
+  </data>
+  <data name="REG_DTM" xml:space="preserve">
+    <value>등록일시</value>
+  </data>
+  <data name="REG_EMP_NM" xml:space="preserve">
+    <value>등록자명</value>
+  </data>
+  <data name="REG_EMP_NO" xml:space="preserve">
+    <value>등록사원번호</value>
+  </data>
+  <data name="REG_USER_ID" xml:space="preserve">
+    <value>등록자ID</value>
+  </data>
+  <data name="REG_USER_NM" xml:space="preserve">
+    <value>등록자명</value>
+  </data>
+  <data name="REMARK" xml:space="preserve">
+    <value>비고</value>
+  </data>
+  <data name="ROLE_ID" xml:space="preserve">
+    <value>권한 ID</value>
+  </data>
+  <data name="ROLE_NM" xml:space="preserve">
+    <value>권한 명</value>
+  </data>
+  <data name="SEQ_NO" xml:space="preserve">
+    <value>순번</value>
+  </data>
+  <data name="SMALL_ICON" xml:space="preserve">
+    <value>작은 이미지명</value>
+  </data>
+  <data name="SORT_SEQ" xml:space="preserve">
+    <value>정렬순서</value>
+  </data>
+  <data name="STATUS" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="STATUS_ID" xml:space="preserve">
+    <value>상태ID</value>
+  </data>
+  <data name="STATUS_NM" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="TASK_ID" xml:space="preserve">
+    <value>TASK ID</value>
+  </data>
+  <data name="TASK_NM" xml:space="preserve">
+    <value>TASK명</value>
+  </data>
+  <data name="TEST_ED_DATE" xml:space="preserve">
+    <value>테스트종료일</value>
+  </data>
+  <data name="TEST_ST_DATE" xml:space="preserve">
+    <value>테스트시작일</value>
+  </data>
+  <data name="TFT_BACK_CNT" xml:space="preserve">
+    <value>수정보완</value>
+  </data>
+  <data name="TFT_USER_ID" xml:space="preserve">
+    <value>검수자ID</value>
+  </data>
+  <data name="TFT_USER_NM" xml:space="preserve">
+    <value>검수자명</value>
+  </data>
+  <data name="TITLE" xml:space="preserve">
+    <value>제목</value>
+  </data>
+  <data name="TOTAL_CNT" xml:space="preserve">
+    <value>총건수</value>
+  </data>
+  <data name="UPD_DTM" xml:space="preserve">
+    <value>수정일시</value>
+  </data>
+  <data name="UPD_EMP_NM" xml:space="preserve">
+    <value>수정자명</value>
+  </data>
+  <data name="UPD_EMP_NO" xml:space="preserve">
+    <value>수정사원번호</value>
+  </data>
+  <data name="UPD_USER_ID" xml:space="preserve">
+    <value>수정자ID</value>
+  </data>
+  <data name="UPD_USER_NM" xml:space="preserve">
+    <value>수정자명</value>
+  </data>
+  <data name="USER_ID" xml:space="preserve">
+    <value>사용자 ID</value>
+  </data>
+  <data name="USER_NM" xml:space="preserve">
+    <value>사용자명</value>
+  </data>
+  <data name="USE_YN" xml:space="preserve">
+    <value>사용여부</value>
+    <comment>Y/N</comment>
+  </data>
+  <data name="IS_NEW" xml:space="preserve">
+    <value>추가여부</value>
+  </data>
+  <data name="VIEW_ID" xml:space="preserve">
+    <value>화면 ID</value>
+  </data>
+  <data name="VIEW_NM" xml:space="preserve">
+    <value>화면명</value>
+  </data>
+  <data name="ITEM_COUNT" xml:space="preserve">
+    <value>상세건수</value>
+  </data>
+  <data name="PRDT_CAT_CD" xml:space="preserve">
+    <value>상품분류코드</value>
+  </data>
+  <data name="PRDT_CAT_NM" xml:space="preserve">
+    <value>상품분류명</value>
+  </data>
+  <data name="PRDT_CAT_PARENT_CD" xml:space="preserve">
+    <value>상위상품분류</value>
+  </data>
+  <data name="PRDT_CAT_NOTES" xml:space="preserve">
+    <value>비고사항</value>
+  </data> 
+</root>

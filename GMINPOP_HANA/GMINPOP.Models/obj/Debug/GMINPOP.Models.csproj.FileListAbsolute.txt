@@ -1,0 +1,6 @@
+C:\source\GMINMES_HANA\GMINPOP_HANA\GMINPOP.Models\bin\Debug\GMINPOP.Models.dll
+C:\source\GMINMES_HANA\GMINPOP_HANA\GMINPOP.Models\bin\Debug\GMINPOP.Models.pdb
+C:\source\GMINMES_HANA\GMINPOP_HANA\GMINPOP.Models\obj\Debug\GMINPOP.Models.csproj.CoreCompileInputs.cache
+C:\source\GMINMES_HANA\GMINPOP_HANA\GMINPOP.Models\obj\Debug\GMINPOP.Models.dll
+C:\source\GMINMES_HANA\GMINPOP_HANA\GMINPOP.Models\obj\Debug\GMINPOP.Models.pdb
+C:\source\GMINMES_HANA\GMINPOP_HANA\GMINPOP.Models\obj\Debug\GMINPOP.Models.csproj.AssemblyReference.cache

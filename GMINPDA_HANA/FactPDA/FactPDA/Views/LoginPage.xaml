@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage    xmlns="http://xamarin.com/schemas/2014/forms"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"                
+                x:Class="FactPDA.Views.LoginPage">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="폰트크기변경" Order="Primary" x:Name="FontChange" Clicked="btnFontChange_Clicked" />
+        <ToolbarItem Text="환경설정" Order="Primary" Clicked="btnSetting_Clicked" />
+        <ToolbarItem Text="환경설정" Order="Primary" x:Name="Setting" Clicked="btnSetting_Clicked" Icon="icon_option.png" />
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Content>
+        <Grid  BackgroundColor="#fff">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="120"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="100"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0" VerticalOptions="Center" HorizontalOptions="Center">
+                <Image Source="orog_mobile.png" />
+            </Grid>
+            <Grid Grid.Row="1" Margin="20,0,20,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="50" />
+                    <RowDefinition Height="50" />
+                    <RowDefinition Height="50" />
+                    <RowDefinition Height="50" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Entry Grid.Row="0"  x:Name="LOGIN_ID" Placeholder="Email or Phone Number" PlaceholderColor="#cccccc" FontSize="{DynamicResource DefaultFontSize}" TextColor="#000033" />
+                <Entry Grid.Row="1"  x:Name="PWD" IsPassword="True" Placeholder="Password" PlaceholderColor="#cccccc" FontSize="{DynamicResource DefaultFontSize}"  TextColor="#000033" />
+                <StackLayout  Grid.Row="2" HorizontalOptions="Start" Orientation="Horizontal">                    
+                    <Label Text="자동로그인" VerticalOptions="CenterAndExpand" />
+                    <Switch x:Name="swiIsSave" HorizontalOptions = "LayoutOptions.Center" VerticalOptions = "LayoutOptions.CenterAndExpand" />
+                </StackLayout>
+                <Button Grid.Row="3"  x:Name="btnLogin" Text="로그인" Clicked="btnLogin_Clicked" BackgroundColor="#000066" TextColor="White" HeightRequest="50" VerticalOptions="Start" FontSize="{DynamicResource DefaultFontSize}" />
+            </Grid>
+            <Grid Grid.Row="2" VerticalOptions="Center" HorizontalOptions="Center" ColumnSpacing="0" RowSpacing="0"  BackgroundColor="#fff">
+                <!--<Image Source="intel_logo.png" />-->
+            </Grid>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

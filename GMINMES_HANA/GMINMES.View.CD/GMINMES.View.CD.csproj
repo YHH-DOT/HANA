@@ -1,0 +1,479 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{88AEE7ED-24B6-4780-8BB6-5BEC523FCBB1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GMINMES.View.CD</RootNamespace>
+    <AssemblyName>GMINMES.View.CD</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>게시\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Dev|AnyCPU'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\Dev\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="DevExpress.Charts.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Office.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v18.1.Drawing, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.PivotGrid.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Export, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.SpellChecker.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Spreadsheet.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraBars.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.UI, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v18.1.Wizard, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Images.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1.Reporting.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1.Core, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v18.1.Extensions, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpellChecker.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpreadsheet.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v18.1, Version=18.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CD130110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD130110L10.Designer.cs">
+      <DependentUpon>CD130110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD130110P10.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CD130110P10.designer.cs">
+      <DependentUpon>CD130110P10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD130110R20.cs">
+      <DependentUpon>CD130110R20.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CD130110R20.designer.cs">
+      <DependentUpon>CD130110R20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD130110R201.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CD130110R20.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="CD140110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD140110L10.Designer.cs">
+      <DependentUpon>CD140110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310410L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310410L10.Designer.cs">
+      <DependentUpon>CD310410L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310310E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310310E10.Designer.cs">
+      <DependentUpon>CD310310E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110151L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110151L10.Designer.cs">
+      <DependentUpon>CD110151L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110152E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110152E10.Designer.cs">
+      <DependentUpon>CD110152E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110151E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110151E10.Designer.cs">
+      <DependentUpon>CD110151E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110150E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110150E10.Designer.cs">
+      <DependentUpon>CD110150E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110150L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110150L10.Designer.cs">
+      <DependentUpon>CD110150L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310310L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310310L10.Designer.cs">
+      <DependentUpon>CD310310L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310410E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310410E10.Designer.cs">
+      <DependentUpon>CD310410E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PatternProcessing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PatternProcessing.Designer.cs">
+      <DependentUpon>PatternProcessing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD120200L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD120200L10.Designer.cs">
+      <DependentUpon>CD120200L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310210E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310210E10.Designer.cs">
+      <DependentUpon>CD310210E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310110E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310110E10.Designer.cs">
+      <DependentUpon>CD310110E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110210E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110210E10.Designer.cs">
+      <DependentUpon>CD110210E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110210L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110210L10.Designer.cs">
+      <DependentUpon>CD110210L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD130110E10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD130110E10.Designer.cs">
+      <DependentUpon>CD130110E10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD210110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD210110L10.Designer.cs">
+      <DependentUpon>CD210110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD210150L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD210150L10.Designer.cs">
+      <DependentUpon>CD210150L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310210L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310210L10.Designer.cs">
+      <DependentUpon>CD310210L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD310110L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD310110L10.Designer.cs">
+      <DependentUpon>CD310110L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110153L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110153L10.Designer.cs">
+      <DependentUpon>CD110153L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110154L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110154L10.Designer.cs">
+      <DependentUpon>CD110154L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CD110152L10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CD110152L10.Designer.cs">
+      <DependentUpon>CD110152L10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GMINMES.CL\GMINMES.CL.csproj">
+      <Project>{6d4c5e25-88f4-46c3-a301-2f91ff579ac0}</Project>
+      <Name>GMINMES.CL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Models\GMINMES.Models.csproj">
+      <Project>{BE2CD573-4126-4799-9F3A-54F18764251F}</Project>
+      <Name>GMINMES.Models</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Util\GMINMES.Util.csproj">
+      <Project>{C909CFB9-8454-47E8-B2D2-8BD341D7F856}</Project>
+      <Name>GMINMES.Util</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Common\GMINMES.Win.Comm.csproj">
+      <Project>{44303271-06B1-47CB-960F-0C17FA9C1A04}</Project>
+      <Name>GMINMES.Win.Comm</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Reports\GMINMES.Win.Reports.csproj">
+      <Project>{e74cc6bd-0737-46d6-bb6b-0799dc4af58e}</Project>
+      <Name>GMINMES.Win.Reports</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.Win.Utils\GMINMES.Win.Utils.csproj">
+      <Project>{777D6CA2-EAC4-40F2-9FDB-23B0A3BB76B0}</Project>
+      <Name>GMINMES.Win.Utils</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GMINMES.View\GMINMES.View.csproj">
+      <Project>{76A269C0-439C-4DD2-AB33-77267A95A587}</Project>
+      <Name>GMINMES.View</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CD130110L10.resx">
+      <DependentUpon>CD130110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD130110P10.resx">
+      <DependentUpon>CD130110P10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD140110L10.resx">
+      <DependentUpon>CD140110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310410L10.resx">
+      <DependentUpon>CD310410L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310310E10.resx">
+      <DependentUpon>CD310310E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110151L10.resx">
+      <DependentUpon>CD110151L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110152E10.resx">
+      <DependentUpon>CD110152E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110151E10.resx">
+      <DependentUpon>CD110151E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110150E10.resx">
+      <DependentUpon>CD110150E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110150L10.resx">
+      <DependentUpon>CD110150L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110154L10.resx">
+      <DependentUpon>CD110154L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310310L10.resx">
+      <DependentUpon>CD310310L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310410E10.de.resx">
+      <DependentUpon>CD310410E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310410E10.es.resx">
+      <DependentUpon>CD310410E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310410E10.ja.resx">
+      <DependentUpon>CD310410E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310410E10.resx">
+      <DependentUpon>CD310410E10.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310410E10.ru.resx">
+      <DependentUpon>CD310410E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PatternProcessing.resx">
+      <DependentUpon>PatternProcessing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD120200L10.resx">
+      <DependentUpon>CD120200L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310210E10.resx">
+      <DependentUpon>CD310210E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310110E10.resx">
+      <DependentUpon>CD310110E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110210E10.resx">
+      <DependentUpon>CD110210E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110210L10.resx">
+      <DependentUpon>CD110210L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD130110E10.resx">
+      <DependentUpon>CD130110E10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD210110L10.resx">
+      <DependentUpon>CD210110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD210150L10.resx">
+      <DependentUpon>CD210150L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310210L10.resx">
+      <DependentUpon>CD310210L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD310110L10.resx">
+      <DependentUpon>CD310110L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CD110152L10.resx">
+      <DependentUpon>CD110152L10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5%28x86 및 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CD130110R20.xsc">
+      <DependentUpon>CD130110R20.xsd</DependentUpon>
+    </None>
+    <None Include="CD130110R20.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CD130110R201.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="CD130110R20.xss">
+      <DependentUpon>CD130110R20.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

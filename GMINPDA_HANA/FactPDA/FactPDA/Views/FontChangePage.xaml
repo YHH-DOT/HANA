@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage  xmlns="http://xamarin.com/schemas/2014/forms"
+                xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                xmlns:fact="clr-namespace:FactPDA.Views;assembly=FactPDA"
+                x:Class="FactPDA.Views.FontChangePage"
+                Title="폰트크기설정">
+    
+    <ContentPage.Content>
+        <StackLayout>
+            <!-- 설정화면 -->
+            <StackLayout IsVisible="True" x:Name="layConfig">
+                <Label Text="폰트변경" BackgroundColor="#000066" TextColor="White" HeightRequest="50"></Label>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                        <ColumnDefinition Width="*"></ColumnDefinition>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <fact:LabelEx Value="폰트크기(폰트크기는 10 ~ 30 사이를 설정하세요)" Grid.Row="0" Grid.Column="0" CellType="GridCaption"></fact:LabelEx>
+                    <Frame Grid.Row="0" Grid.Column="1">
+                        <Entry x:Name="txtFontSize" Keyboard="Numeric"></Entry>    
+                    </Frame>
+                    
+                </Grid>
+                <StackLayout Orientation="Horizontal" VerticalOptions="End" AnchorY="100" HorizontalOptions="End"  Margin="0, 10, 0, 0">
+                    <Button Text="저장" Grid.Row="10" Grid.Column="0" Clicked="btnSave_Clicked"  BackgroundColor="#000066" TextColor="#ffffff"></Button>
+                    <Button Text="취소" Grid.Row="10" Grid.Column="1" Clicked="btnClose_Clicked" BackgroundColor="#000066" TextColor="#ffffff" Margin="10,0,10,0"></Button>
+                </StackLayout>
+            </StackLayout>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
